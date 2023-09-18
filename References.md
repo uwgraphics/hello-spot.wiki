@@ -1,0 +1,1 @@
+https://support.bostondynamics.com/s/spot-product-safety - Boston Dynamics Safety Guide
