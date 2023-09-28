@@ -52,7 +52,9 @@ Derived from Reference (a)
 1. Walk Spot to charging, storage, or transport location.  Always walk Spot instead of carrying it whenever possible. 
 2. Place arm into the 'Stow' pose per Reference (b).
 3. Using the controller, have Spot sit and power off motors.
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/9c66ce7e-ad13-42bd-9d1b-d9cc56829f85)
+
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/9c66ce7e-ad13-42bd-9d1b-d9cc56829f85)
+
 4. Engage the motor lockout button. The button should turn from slowly flashing red to solid blue.
 5. Power off the robot by pressing and holding the power button for two seconds.
 6. Select controller's Disconnect option.
@@ -68,7 +70,7 @@ Derived from Reference (b)
 1. Ensure robot is powered off, sitting, and safe. 
 1. Check State of Charge button on the battery. If charge is below 40% (2 bars), charge battery before installing.
 
-        ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/f8cfd0c3-ea59-4510-9163-88adc6b77052)
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/f8cfd0c3-ea59-4510-9163-88adc6b77052)
 ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/ad68ef4b-2be2-49ff-a44e-ab98343c1759)
 
 2. If the arm is installed on the robot, remove it per OI 5.2.2.
@@ -91,7 +93,7 @@ Derived from Reference (b)
 
 4. Unlatch the battery handle and pull the battery out of the robot.
 
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7b288747-1bc5-4aa4-a4df-a9354b50485d)
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7b288747-1bc5-4aa4-a4df-a9354b50485d)
 
 5. Roll the robot back over, again using safe rolling and the fabric handles.
 
