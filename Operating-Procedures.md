@@ -20,3 +20,31 @@
         
             ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/cbfb3154-2e0c-4778-b3ba-52948a0fcab4)
 
+        3. Slide the end of the battery opposite the carrying handle into the rear of the battery compartment, and then latch the handle. Ensure the handle is properly latched.
+
+            ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7b288747-1bc5-4aa4-a4df-a9354b50485d)
+
+        4. Roll the robot back over, again using safe rolling and the fabric handles and proceed with startup.
+    2. If battery is installed in the robot:
+        1. Ensure that the robot is disconnected from the power cable.
+    3. Check State of Charge button on the battery or battery level on the robot controller to ensure that the robot has enough charge for operation.
+
+        ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/f8cfd0c3-ea59-4510-9163-88adc6b77052)
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/ad68ef4b-2be2-49ff-a44e-ab98343c1759)
+    4. Press and hold the power button for two seconds. The fans should turn on and spin loudly for approximately two minutes while Spot's computers and WiFi network are booting. 
+
+2. Once the lights on the front of the robot are flashing rainbow and fans ramp down, connect the controller as follows:
+    1. Power on the controller and open the Spot app.
+    2. Select the appropriate network to control the robot.
+    3. Select the Spot from the list of available WiFi networks. The Spot should appear as (INSERT NAME HERE).
+    4. Enter the user name and password:
+       1. Username: TBD
+       2. Password: TBD
+    5. Select "Observe" or "Power On" on the controller.
+3. Enable motor power by pressing the motor lockout button on the rear of the robot. Ensure any bystanders are clear of the robot and operators are attentive. Spot could now move unexpectedly and is considered an active robot.
+4. Once the motor lockout button is flashing red, turn motor power on using the tablet.
+    1. Select the power icon, then slide the motor power toggle to 'on'. The button will flash faster, then turn solid red. This indicates that motors are fully powered on and the robot is ready for use. 
+    
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/e6a72621-fd70-48a2-a12e-41cc61e37319)
+
+
