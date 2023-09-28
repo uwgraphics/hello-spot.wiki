@@ -45,6 +45,6 @@
 4. Once the motor lockout button is flashing red, turn motor power on using the tablet.
     1. Select the power icon, then slide the motor power toggle to 'on'. The button will flash faster, then turn solid red. This indicates that motors are fully powered on and the robot is ready for use. 
     
-    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/e6a72621-fd70-48a2-a12e-41cc61e37319)
+        ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/e6a72621-fd70-48a2-a12e-41cc61e37319)
 
 
