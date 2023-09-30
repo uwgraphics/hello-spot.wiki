@@ -58,8 +58,10 @@ Derived from Reference (a)
 4. Engage the motor lockout button. The button should turn from slowly flashing red to solid blue.
 5. Power off the robot by pressing and holding the power button for two seconds.
 6. Select controller's Disconnect option.
-7. If robot will not be stored with battery installed, remove the battery per OI 5.1.2 and place battery into charger.
-8. If robot will be stored with battery installed, plug robot into power source. 
+7. If robot is being stored:
+    1. If robot will not be stored with battery installed, remove the battery per OI 5.1.2 and place battery into charger.
+    2. If robot will be stored with battery installed, plug robot into power source.
+8. If robot is being transported, proceed per OP 4.
 
 # OP 4 - Transport and Handling Procedures
 # OI 5 - Maintenance Procedures
@@ -103,6 +105,48 @@ Derived from Reference (b)
 ### OI 5.2.2 - Removing Spot Arm
 ## OI 5.4 - Preventative Maintenance
 # OI 6 - Network Configuration
+## OI 6.1 - Connecting Directly to Spot
+### OI 6.1.1 - Direct WiFi - Access Point Mode
+1. Power on Spot per OP 2.
+2. Go to your computer’s WiFi settings, and select Spot’s WiFi access point from the list.
+3. Log in to the WiFi network using the following credentials:
+    1. Username: TBD
+    2. Password: TBD
+4. Use a Chromium web browser to navigate to Spot’s IP: https://192.168.80.3/
+5. Select ‘Advanced’ then ‘Proceed’ on the Spot Admin Console page that appears.
+6. Log in with the admin credentials:
+    1. Username: TBD
+    2. Password: TBD
+### OI 6.1.2 - Direct Ethernet
+This mode is faster than WiFi, and should be used for transferring large files. An Ethernet cable is kept in LOCATION TBD.
+1. Power on Spot per OP 2.
+2. Connect one end of an Ethernet cable to the robot’s rear Ethernet port, and the other end to your computer.
+3. Manually set the IPV4 network adapter setting to share the same subnet as Spot. 
+    1. Set the static IPv4 address to 10.0.0.X, where X can be any number between 1 and 254.
+    2. Set the IPv4 subnet mask to 255.255.255.0 
+4. Apply the settings.
+    1. Ping the robot’s IP address (10.0.0.3) 
+    2. If the ping fails, double check the Ethernet address information by connecting with WiFi and examining the Ethernet tab in ADMIN CONSOLE > Network Setup
+5. Use a Chromium web browser to navigate to Spot’s IP: https://192.168.80.3/
+6. Select ‘Advanced’ then ‘Proceed’ on the Spot Admin Console page that appears.
+7. Log in with the admin credentials:
+    1. Username: TBD
+    2. Password: TBD
+## OI 6.2 - Network Configuration
+
+### OI 6.2.1 - Connect Spot to a wired network
+1. Access the Spot Admin Console through the WiFi address per instructions above.
+2. Go to Network Setup > Ethernet
+3. Toggle on ‘Enable DHCP’ or enter a static address.
+    1. Ensure that a DHCP reservation using Spot’s MAC address has been set up with DoIT.
+4. Set the DNS Nameserver to 8.8.8.8 (Google DNS)
+5. Enable ‘Is Current Default Route’.
+6. Select APPLY and confirm. A green confirmation box at the top of the page will appear, indicating that settings have applied.
+
+### OI 6.2.2 - Connect Spot to a shared WiFi network (Client Mode)
+
+### OI 6.2.3 - Disconnect from a shared network
+
 # OI 7 - Administrative Items
 ## OI 7.1 - Filling out Spot Usage Log 
 
