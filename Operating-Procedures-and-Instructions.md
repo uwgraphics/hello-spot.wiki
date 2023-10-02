@@ -71,9 +71,13 @@ Derived from Reference (a)
 # OI 4 - Transport and Handling Procedures
 ## OI 4.1: Lifting Spot
 Developed from Reference (f)
+
 ⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
+
 ⚠ **CAUTION** ⚠ Only lift Spot with its legs if lifting with the integrated handles is not possible.
+
 ⚠ **CAUTION** ⚠ Spot's integrated handles are located near pinch points in the robot's hip joints. Proceed with caution when using handles to avoid injury.
+
 1. If robot is being lifted with its integrated handles:
     1. Power off robot per OP 3.1.
     2. Ensure robot is in the 'Sit' position on a stable surface.
