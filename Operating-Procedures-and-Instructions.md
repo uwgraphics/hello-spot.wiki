@@ -19,7 +19,7 @@ Derived from Reference (a)
 ## OP 2.1 - Before Startup
 1.	Perform pre-startup inspection of the robot. This should include inspection of all robot body panels, inspection of cameras, and inspection of the battery and battery compartment. If arm is installed on Spot, check that all joints and the manipulator/gripper assembly show no signs of visible damage.
 2.	If nothing appears abnormal, proceed to the remaining startup steps. If any abnormalities are found, correct them before proceeding. 
-3.	Make an entry in the Spot Usage Log per OI 7.1. 
+3.	Make an entry in the Spot Usage Log per OI 8.1. 
 4.	Unplug the robot from Ethernet, power, and any other connections and properly reinstall port covers.
 5.	Ensure all bystanders are aware the robot is being activated. If necessary, cordon off an area for the robot to operate in.
 
@@ -96,6 +96,9 @@ Developed from Reference (f) and Reference (c)
 ⚠ **CAUTION** ⚠ Robot cannot be rolled if Spot Arm is installed. Rolling the robot with the Spot Arm installed will result in damage and potential loss of operator authorization.
 ### OI 4.2.1 Safe Rolling
 ### OI 4.2.2 Rolling using Robot Controller
+## OI 4.3 Transporting Spot
+### OI 4.3.1 Transporting Spot Within the Computer Sciences Building
+### OI 4.3.2 Transporting Spot Over Longer Distances
 # OI 5 - Maintenance Procedures
 ## OI 5.1 - Installing and Removing Battery
 Derived from Reference (b)
@@ -212,11 +215,10 @@ Note: Spot has 4 internal IP networks. To avoid routing conflicts, the robot sho
         1. The red light on the Motor Power button must fully turn on/off between each press.
         2. Be sure to press the Motor Lockout button as shown below and not the Power Button.
         ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/af714a3a-02c5-4abd-9b56-deff99e6a7f3)
+# OI 7 - Spot Arm Procedures
 
-
-
-# OI 7 - Administrative Items
-## OI 7.1 - Filling out Spot Usage Log 
+# OI 8 - Administrative Items
+## OI 8.1 - Filling out Spot Usage Log 
 
 
 # References:
