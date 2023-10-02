@@ -1,7 +1,12 @@
 **Operating Procedures (OPs) must be performed every time the robot is used. Operating Instructions (OIs) describe individual actions that may be needed as part of an OP.**
 
 # OI 1 - Spot Basic Information
-## OI 1.1 - Anatomy 
+## OI 1.1 - Anatomy
+### OI 1.2 - Basic Diagram and Terminology
+### OI 1.3 - Pinch Points and Hazards
+1. Pinch Point Diagram - Main Body
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/d0e156c0-81a4-4a30-bd22-2f091934e649)
+
 ## OI 1.2 - Indicators
 # OP 2 - Startup Procedures
 Derived from Reference (a)
@@ -61,9 +66,35 @@ Derived from Reference (a)
 7. If robot is being stored:
     1. If robot will not be stored with battery installed, remove the battery per OI 5.1.2 and place battery into charger.
     2. If robot will be stored with battery installed, plug robot into power source.
-8. If robot is being transported, proceed per OP 4.
+8. If robot is being transported, proceed per relevant section of OI 4.
 
-# OP 4 - Transport and Handling Procedures
+# OI 4 - Transport and Handling Procedures
+## OI 4.1: Lifting Spot
+Developed from Reference (f)
+⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
+⚠ **CAUTION** ⚠ Only lift Spot with its legs if lifting with the integrated handles is not possible.
+⚠ **CAUTION** ⚠ Spot's integrated handles are located near pinch points in the robot's hip joints. Proceed with caution when using handles to avoid injury.
+1. If robot is being lifted with its integrated handles:
+    1. Power off robot per OP 3.1.
+    2. Ensure robot is in the 'Sit' position on a stable surface.
+    3. As a pair, reach down and grab the fabric handles at the robot's hips. Handles should be grabbed with a closed fist to avoid pinch points at hips  as described in OI 1.3. 
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/095d2b93-cabe-44d0-b53f-797449206547)
+    4. As a pair, lift with knees and move Spot as needed. Be sure to communicate with lifting partner to avoid damage to robot. See below for an example of a good lift. 
+    ![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/96ab3bd8-630f-472c-8589-0713f046810b)
+    5. Carefully place the robot down on the new surface and release handles. 
+2. If robot is being lifted by its legs:
+    1. Ensure robot is on its back, with legs folded.
+    2. Carefully fold out robot's legs to their full length. Avoid pinch points at knee and hip joints as described in OI 1.3. 
+    3. Grip legs just below the foot with a closed fist.
+    4. As a pair, lift with knees and move Spot as needed. Be sure to communicate with lifting partner to avoid damage to robot. See below for an example of a good lift.
+    ![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/8b45a5ac-593b-4694-b0c0-9d3b8bff4d6a)
+    3. Fold legs back into position once lift is complete. 
+    4. If necessary, roll robot onto its belly using safe rolling per OI 4.2.1.
+## OI 4.2 - Rolling Spot
+Developed from Reference (f) and Reference (c)
+⚠ **CAUTION** ⚠ Robot cannot be rolled if Spot Arm is installed. Rolling the robot with the Spot Arm installed will result in damage and potential loss of operator authorization.
+### OI 4.2.1 Safe Rolling
+
 # OI 5 - Maintenance Procedures
 ## OI 5.1 - Installing and Removing Battery
 Derived from Reference (b)
@@ -76,7 +107,7 @@ Derived from Reference (b)
 ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/ad68ef4b-2be2-49ff-a44e-ab98343c1759)
 
 2. If the arm is installed on the robot, remove it per OI 5.2.2.
-3. Roll the robot onto its back using safe rolling and the fabric handles on the robot’s hips as described in Reference (c).
+3. Roll the robot onto its back using safe rolling per OI 4.2.1.
         
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/cbfb3154-2e0c-4778-b3ba-52948a0fcab4)
 
@@ -84,12 +115,12 @@ Derived from Reference (b)
 
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7b288747-1bc5-4aa4-a4df-a9354b50485d)
 
-5. Roll the robot back over, again using safe rolling and the fabric handles.
+5. Roll the robot back over, again using safe rolling per OI 4.2.1.
 
 ### OI 5.1.2 - Removing Battery
 1. Ensure robot is powered off, sitting, and safe. 
 2. If the arm is installed on the robot, remove it per OI 5.2.2.
-3. Roll the robot onto its back using safe rolling and the fabric handles on the robot’s hips as described in Reference (c).
+3. Roll the robot onto its back using safe rolling per OI 4.2.1.
         
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/cbfb3154-2e0c-4778-b3ba-52948a0fcab4)
 
@@ -97,7 +128,7 @@ Derived from Reference (b)
 
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7b288747-1bc5-4aa4-a4df-a9354b50485d)
 
-5. Roll the robot back over, again using safe rolling and the fabric handles.
+5. Roll the robot back over, again using safe rolling per OI 4.2.1.
 
 ### OI 5.1.3 - Hot Swapping Battery
 ## OI 5.2 - Installing and Removing Spot Arm
@@ -197,3 +228,5 @@ Reference (c): [Safe Rolling](https://support.bostondynamics.com/s/article/Safel
 Reference (d): [Spot Arm Information for Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf)
 
 Reference (e): [Spot Network Setup](https://support.bostondynamics.com/s/article/Spot-network-setup)
+
+Reference (f): [Preparing for Spot and Safe Handling:](https://support.bostondynamics.com/s/article/Safely-Handling-Spot#SafeUnboxing)
