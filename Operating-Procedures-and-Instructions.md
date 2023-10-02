@@ -92,9 +92,10 @@ Developed from Reference (f)
     4. If necessary, roll robot onto its belly using safe rolling per OI 4.2.1.
 ## OI 4.2 - Rolling Spot
 Developed from Reference (f) and Reference (c)
+
 ⚠ **CAUTION** ⚠ Robot cannot be rolled if Spot Arm is installed. Rolling the robot with the Spot Arm installed will result in damage and potential loss of operator authorization.
 ### OI 4.2.1 Safe Rolling
-
+### OI 4.2.2 Rolling using Robot Controller
 # OI 5 - Maintenance Procedures
 ## OI 5.1 - Installing and Removing Battery
 Derived from Reference (b)
