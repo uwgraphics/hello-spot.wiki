@@ -20,8 +20,8 @@ Derived from Reference (a)
     2. If battery is installed in the robot, ensure that the robot is disconnected from the power cable.
     3. Check battery charge by using the State of Charge button on the battery or battery level indication on the robot controller to ensure that the robot has enough charge for operation. If battery charge is below 40%, remove the battery per [OI 5.1.2](/OI%205%20-%20Maintenance%20Procedures.md/##OI%205.1/###OI%205.1.2). and charge it before using the robot.
 
-        ![image](/Images/state_of_charge.jpg)![image](/Images/battery_level.gif)
-        ![image](/Images/tablet_battery_info.jpg)
+        [[/Images/state_of_charge.jpg]]![[/Images/battery_level.gif]]
+        [[/Images/tablet_battery_info.jpg]]
     4. Press and hold the power button for two seconds. The fans should turn on and spin loudly for approximately two minutes while Spot's computers and WiFi network are booting. 
 
 2. Once the lights on the front of the robot are flashing rainbow and fans ramp down, connect the controller as follows:
@@ -36,4 +36,4 @@ Derived from Reference (a)
 4. Once the motor lockout button is flashing red, turn motor power on using the tablet.
     1. Select the power icon, then slide the motor power toggle to 'on'. The button will flash faster, then turn solid red. This indicates that motors are fully powered on and the robot is ready for use. 
     
-        ![image](/Images/motor_power_indicators.jpg)
+        [[/Images/motor_power_indicators.jpg]]
