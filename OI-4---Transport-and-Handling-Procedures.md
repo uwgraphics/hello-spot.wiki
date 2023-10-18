@@ -26,7 +26,7 @@ Developed from Reference (f) and Reference (c)
 ## OI 4.3 Transporting Spot
 ### OI 4.3.1 Transporting Spot Within the Computer Sciences Building
 ### OI 4.3.2 Transporting Spot Over Longer Distances
-### OI 4.4 Unboxing Spot with Arm
+## OI 4.4 Unboxing Spot with Arm
 Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
 ⚠ **CAUTION** ⚠ Be sure to not overextend Spot Arm joints when maneuvering robot. Refer to Spot Arm information in OI 7[ADD LINK].
 1. Open the case and remove the foam bridge across the center. If needed, remove the robot controller and accessories from their locations in the case. 
@@ -42,4 +42,7 @@ Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article
 
 6. With two people, lift Spot out of the case using the handles at both ends of the robot per OI 4.1[ADD LINK]. 
 
-### OI 4.5 Boxing Spot with Arm
+## OI 4.5 Boxing Spot with Arm
+Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
+⚠ **CAUTION** ⚠ Be sure to rotate and orient the joints exactly as described, otherwise it may ultimately not sit properly in the box.
+1. 
