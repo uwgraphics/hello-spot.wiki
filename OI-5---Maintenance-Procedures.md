@@ -9,7 +9,6 @@ Derived from Reference (b)
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/f8cfd0c3-ea59-4510-9163-88adc6b77052)
 ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/ad68ef4b-2be2-49ff-a44e-ab98343c1759)
 
-2. If the arm is installed on the robot, remove it per OI 7.1.2.
 3. Roll the robot onto its back using safe rolling per OI 4.2.1.
         
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/cbfb3154-2e0c-4778-b3ba-52948a0fcab4)
@@ -22,8 +21,7 @@ Derived from Reference (b)
 
 ### OI 5.1.2 - Removing Battery
 1. Ensure robot is powered off, sitting, and safe. 
-2. If the arm is installed on the robot, remove it per OI 7.1.2.
-3. Roll the robot onto its back using safe rolling per OI 4.2.1.
+3. Roll the robot onto its back or side using safe rolling per OI 4.2.1.
         
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/cbfb3154-2e0c-4778-b3ba-52948a0fcab4)
 
