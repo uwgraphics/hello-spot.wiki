@@ -1,10 +1,10 @@
-# OP 3 - Shutdown Procedure
+# OI 3 - Shutdown Procedure
 
 ⚠ **CAUTION** ⚠ Do NOT operate Spot with less than two people present. This robot is not human-safe and can cause injury if improperly operated.
 
 ⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
 
-## OP 3.1 - Shutdown Instructions
+## OI 3.1 - Shutdown Instructions
 1. Walk Spot to charging, storage, or transport location.  Always walk Spot instead of carrying it whenever possible. 
 2. Place arm into the 'Stow' pose per [OI 7.2.1](/OI%207%20-%20Spot%20Arm%20Procedures.md/##OI%207.2/###OI%207.2.1).
 3. Using the controller, have Spot sit and power off motors.
