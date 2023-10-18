@@ -18,3 +18,5 @@
     1. If robot will not be stored with battery installed, remove the battery per [OI 5.1.2](/OI%205%20-%20Maintenance%20Procedures.md/##OI%205.1/###OI%205.1.2) and place battery into charger.
     2. If robot will be stored with battery installed, plug robot into power source.
 8. If robot is being transported, proceed per relevant section of [OI 4](/OI%204%20-%20Transport%20and%20Handling%20Procedures.md).
+
+## OI 3.2 - Tablet Controller Shutdown
