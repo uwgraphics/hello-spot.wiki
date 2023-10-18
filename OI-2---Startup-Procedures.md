@@ -1,4 +1,4 @@
-# OP 2 - Startup Procedures
+# OI 2 - Startup Procedures
 Derived from Reference (a)
 
 ⚠ **CAUTION** ⚠ Do NOT operate Spot with less than two people present. This robot is not human-safe and can cause injury if improperly operated.
@@ -14,7 +14,7 @@ Derived from Reference (a)
 5.  Unplug the robot from Ethernet, power, and any other connections and properly reinstall port covers.
 6.	Ensure all bystanders are aware the robot is being activated. If necessary, cordon off an area for the robot to operate in.
 
-## OP 2.2 - Startup Instructions 
+## OI 2.2 - Startup Instructions 
 1. To power on the robot:
     1. If battery is not installed in the robot, install per [OI 5.1.1](/OI%205%20-%20Maintenance%20Procedures.md/##OI%205.1/###OI%205.1.1).
     2. If battery is installed in the robot, ensure that the robot is disconnected from the power cable.
