@@ -6,7 +6,7 @@ Derived from Reference (a)
 ⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
 
 ⚠ **CAUTION** ⚠ Only operate Spot in a controlled space to prevent bystander interaction.
-## OP 2.1 - Before Startup
+## OI 2.1 - Before Startup
 1.	Perform pre-startup inspection of the robot. This should include inspection of all robot body panels, inspection of cameras, and inspection of the battery and battery compartment. If arm is installed on Spot, check that all joints and the manipulator/gripper assembly show no signs of visible damage.
 2.	If nothing appears abnormal, proceed to the remaining startup steps. If any abnormalities are found, correct them before proceeding.
 3.  Confirm that the software versions shown on the robot and controller match per [OI 5.3.1](/OI%205%20-%20Maintenance%20Procedures.md/##OI%205.3/###OI%205.3.1)
@@ -14,7 +14,7 @@ Derived from Reference (a)
 5.  Unplug the robot from Ethernet, power, and any other connections and properly reinstall port covers.
 6.	Ensure all bystanders are aware the robot is being activated. If necessary, cordon off an area for the robot to operate in.
 
-## OI 2.2 - Startup Instructions 
+## OI 2.2 - Robot Startup Instructions 
 1. To power on the robot:
     1. If battery is not installed in the robot, install per [OI 5.1.1](/OI%205%20-%20Maintenance%20Procedures.md/##OI%205.1/###OI%205.1.1).
     2. If battery is installed in the robot, ensure that the robot is disconnected from the power cable.
@@ -37,3 +37,5 @@ Derived from Reference (a)
     1. Select the power icon, then slide the motor power toggle to 'on'. The button will flash faster, then turn solid red. This indicates that motors are fully powered on and the robot is ready for use. 
     
         [[/Images/motor_power_indicators.jpg]]
+
+## OI 2.3 - Tablet Controller Startup 
