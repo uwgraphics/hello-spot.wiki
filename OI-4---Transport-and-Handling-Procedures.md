@@ -35,6 +35,9 @@ Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article
 ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/e112f7c6-979d-441f-be4d-92830e5b916e)
 
 3. Twist the upper forearm 45 degrees counterclockwise while holding the gripper in place (i.e. the gripper should not rotate).
+
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/bcc4555e-d959-4517-82a3-89b3c10ed81b)
+
 4. Rotate the base of the arm clockwise 180 degrees. Arm should now be facing towards the front of Spot.
 5. Lower the arm into the stowed position as shown below. 
 
@@ -45,4 +48,14 @@ Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article
 ## OI 4.5 Boxing Spot with Arm
 Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
 ⚠ **CAUTION** ⚠ Be sure to rotate and orient the joints exactly as described, otherwise it may ultimately not sit properly in the box.
-1. 
+1. Position the robot such that the front of the robot is oriented towards the right side of the case (as you are facing it with the top open).
+2. With two people, lifting per OI 4.1 [ADD LINK], lift the robot into the case.
+3. Grab the last gripper joint and pull straight up so the arm is fully extended. 
+4. Rotate the base of the arm counter-clockwise 180 degrees.
+5. Twist the upper forearm 45 degrees clockwise while holding the gripper in place.  
+
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/78fd1ed8-314a-4b86-a9f9-549885a303c3)
+
+6. Lower the arm onto the back of the robot, placing the foam bridge underneath the elbow. Spot should look like the image below:
+
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/984199fc-b38b-4b2b-9391-d87e848c8506)
