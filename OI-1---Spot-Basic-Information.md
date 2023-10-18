@@ -45,3 +45,5 @@ For more information on Spot specifications, see the Instructions for Use linked
 ## OI 1.4 - Safety Concerns
 
 ## OI 1.5 - Robot Controller
+### OI 1.5.1 - Robot Controller Overview
+### OI 1.5.2 - Basic Spot Operations with Robot Controller
