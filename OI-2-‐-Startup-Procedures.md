@@ -7,6 +7,7 @@ Derived from Reference (a)
 
 ⚠ **CAUTION** ⚠ Only operate Spot in a controlled space to prevent bystander interaction.
 ## OI 2.1 - Before Startup
+1.  Unbox the robot per [OI 4.4](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-45-boxing-spot-with-arm)
 1.  Perform pre-startup inspection of the robot. This should include inspection of all robot body panels, inspection of cameras, and inspection of the battery and battery compartment. If arm is installed on Spot, check that all joints and the manipulator/gripper assembly show no signs of visible damage.
 2.  If nothing appears abnormal, proceed to the remaining startup steps. If any abnormalities are found, correct them before proceeding.
 3.  Confirm that the software versions shown on the robot and controller match.
