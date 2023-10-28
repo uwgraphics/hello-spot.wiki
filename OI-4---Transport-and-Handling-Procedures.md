@@ -10,10 +10,10 @@ Developed from Reference (f)
 
 2. As a pair, reach down and grab the fabric handles at the robot's hips. Handles should be grabbed with a closed fist to avoid pinch points at hips.
 
-    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/095d2b93-cabe-44d0-b53f-797449206547)
-
 3. As a pair, lift with knees and move Spot as needed. Be sure to communicate with lifting partner to avoid damage to robot. See below for an example of a good lift. 
-    ![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/96ab3bd8-630f-472c-8589-0713f046810b)
+      
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/543f9705-450c-42a6-a04c-872a755951ba)
+
 4. Carefully place the robot down on the new surface and release handles. Ensure that no leg joints are improperly positioned 
 
 ## OI 4.2 - Rolling Spot
