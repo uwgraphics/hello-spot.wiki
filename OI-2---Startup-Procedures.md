@@ -39,3 +39,10 @@ Derived from Reference (a)
         [[/Images/motor_power_indicators.jpg]]
 
 ## OI 2.3 - Tablet Controller Startup 
+1.   Unplug the tablet and press the power button as shown below
+
+![image](https://github.com/uwgraphics/hello-spot/assets/124805046/10c9ecd2-a3a1-4a64-ab9e-c956e73b75ca)
+
+2.   Swipe up from the lock screen and select the Spot app.
+
+3.   Proceed with robot startup.
