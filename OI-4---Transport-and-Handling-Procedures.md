@@ -6,15 +6,15 @@ Developed from Reference (f)
 
 ⚠ **CAUTION** ⚠ Spot's integrated handles are located near pinch points in the robot's hip joints. Proceed with caution when using handles to avoid injury.
 
-1. Power off robot per OP 3.1.
-2. Ensure robot is in the 'Sit' position on a stable surface.
-3. As a pair, reach down and grab the fabric handles at the robot's hips. Handles should be grabbed with a closed fist to avoid pinch points at hips  as described in OI 1.3[ADD LINK]. 
+1. Robot can only be lifted if the robot is powered off or sitting with the motors locked out. As a reminder, the motor lockout button must be entirely OFF for the lockout to be engaged. If the motor lockout button is still red (flashing or solid), refer to [OI 2.2.3](https://github.com/uwgraphics/hello-spot/wiki/OI-2---Startup-Procedures#oi-22---robot-startup-instructions) to determine next steps. Typically, motors must be turned off by the tablet controller, then have the lockout engaged.
+
+2. As a pair, reach down and grab the fabric handles at the robot's hips. Handles should be grabbed with a closed fist to avoid pinch points at hips.
 
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/095d2b93-cabe-44d0-b53f-797449206547)
 
-4. As a pair, lift with knees and move Spot as needed. Be sure to communicate with lifting partner to avoid damage to robot. See below for an example of a good lift. 
+3. As a pair, lift with knees and move Spot as needed. Be sure to communicate with lifting partner to avoid damage to robot. See below for an example of a good lift. 
     ![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/96ab3bd8-630f-472c-8589-0713f046810b)
-5. Carefully place the robot down on the new surface and release handles. 
+4. Carefully place the robot down on the new surface and release handles. Ensure that no leg joints are improperly positioned 
 
 ## OI 4.2 - Rolling Spot
 Developed from Reference (f) and Reference (c)
