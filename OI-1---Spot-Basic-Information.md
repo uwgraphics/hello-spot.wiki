@@ -1,5 +1,11 @@
 # OI 1 - Spot Basic Information
 UNDER DEVELOPMENT
+
+
+
+
+
+
 Spot is a quadrupedal robot produced by Boston Dynamics. It comes with a large amount of out-of-box functionality, allowing us to focus less on basic operation and more on advanced applications and new sensors. The following section provides a basic overview of the robot and its characteristics. 
 
 ## OI 1.1 - Anatomy
