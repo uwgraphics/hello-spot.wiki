@@ -6,6 +6,8 @@ Review the following links from Boston Dynamics:
 
 [Introduction to the Spot Battery and Charger](https://support.bostondynamics.com/s/article/Introduction-to-the-Spot-battery-and-charger) (until the Troubleshooting and Maintenance section)
 
+[Unboxing Spot Arm](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing)
+
 [Operational Basics](https://support.bostondynamics.com/s/article/Spot-on)
 
 [Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
@@ -20,6 +22,17 @@ Suggested, but not explicitly required:
 
 Review the following lab-specific procedures:
 
+[OI 2 - Startup Procedures](https://github.com/uwgraphics/hello-spot/wiki/OI-2---Startup-Procedures)
+
+[OI 3 - Shutdown Procedures](https://github.com/uwgraphics/hello-spot/wiki/OI-3---Shutdown-Procedures)
+
+[OI 4.1 - Lifting Spot](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-41-lifting-spot)
+
+[OI 4.4 - Unboxing Spot with Arm](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-44-unboxing-spot-with-arm)
+
+[OI 4.5 - Boxing Spot with Arm](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-45-boxing-spot-with-arm)
+
+[OI 8 - Lessons Learned](https://github.com/uwgraphics/hello-spot/wiki/OI-8-%E2%80%90-Lessons-Learned) This OI will be continuously updated as we gain more operational experience with the robot. 
 
 # Robot Safety
 
@@ -28,8 +41,6 @@ Review the following lab-specific procedures:
 [Spot Battery and Charging](https://youtu.be/zWtQEAg4O58?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
 
 [Spot Operational Safety](https://youtu.be/hAJpHUf6xOE?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
-
-Lessons Learned
 
 Safety decisions are based on the judgement of the operator. All authorized operators are expected to understand the risks and limitations of the Spot platform and operate the robot accordingly.
 
