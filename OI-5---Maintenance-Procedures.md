@@ -30,13 +30,3 @@ Derived from Reference (b)
 
 ### OI 5.1.3 - Hot Swapping Battery
 
-## OI 5.2 - Preventative Maintenance
-## OI 5.3 Maintaining Spot System Software
-### OI 5.3.1 - Verifying Current Software
-1. If using tablet settings:
-
-2. If using admin console:
-### OI 5.3.2 - Updating Robot Software
-### OI 5.3.3 - Updating Tablet Software
-1. Using robot: 
-2. Using Boston Dynamics website:
