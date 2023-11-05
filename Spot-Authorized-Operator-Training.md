@@ -1,12 +1,29 @@
+The Spot and Spot Arm are delivered with detailed and comprehensive Manuals that provide all the information pertaining to the safe and effective operation of Spot and Spot Arm. As such, to Become an Authorized Operator, you will need to learn information from those two sources. The essential parts of the safety and operation information detailed in the manuals "Spot Instructions for Use" and "Spot Arm Information for Use" are linked to below. Additionally, to become an Authorized Operator, you will need to learn the rules regarding the operation of OUR Spot specifically in OUR campus spaces/offices -- that information can be found in Lab Policy for Operating Spot.
+
+1. Key Terminology, Legend, and Schematic -- Section 1.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+2. Spot Safety Instructions 
+[Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
+3. Spot Arm Safety and Risk Assessment -- Section 2.4 of [Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf)
+
+3. [Unboxing Spot Arm](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing)
+
+Restrictions on the Environments -- Section 2.8 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+
+Obstacle Avoidance -- Section 2.7 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+
+
+
+Unboxing: Getting Spot into and out of its box.
+
 
 # Familiarization:
 Review the following links from Boston Dynamics:
 
-[Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
+
 
 [Introduction to the Spot Battery and Charger](https://support.bostondynamics.com/s/article/Introduction-to-the-Spot-battery-and-charger) (until the Troubleshooting and Maintenance section)
 
-[Unboxing Spot Arm](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing)
+
 
 [Operational Basics](https://support.bostondynamics.com/s/article/Spot-on)
 
