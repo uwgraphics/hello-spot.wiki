@@ -7,9 +7,9 @@ We take safety seriously in the lab. As an Authorized Operator, you will be resp
 
 Becoming an Authorized Operator involves 2 main steps:
 1. To learn how to operate spot safely and effectively in general, you will need to read excerpts from the "Spot Instructions for Use" which details important safety considerations and operational instructions.
-2. To learn how to operate the Spot in our campus spaces, you will need to read the Lab Policy for Operating Spot. 
+2. To learn how to operate the Spot in our campus spaces, you will need to read the Lab Policy for Operating Spot.
 
-To become an Authorized Operator, follow the steps in the Authorized Operator Training tab.
+To become an Authorized Operator, follow the steps in the (1) Authorized Operator Training tab, and (2) Lab Policy for Operating Spot
 
 
 
