@@ -12,6 +12,7 @@ The Lab Rules and Policy concerning the use of Spot are guided by the following 
 8. Share your experiences so we all learn from them
 9. Think as a community of robot users
 
+foo
 
 ## Rules
 1. The spot may only be touched by an "Authorized Operator". An authorized operator is someone who has followed the steps outlined in the section "Becoming an Authorized Operator" and therefore gained the privilege to operate the robot.
