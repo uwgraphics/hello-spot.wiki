@@ -1,10 +1,13 @@
 The Spot and Spot Arm are delivered with detailed and comprehensive Manuals that provide all the information pertaining to the safe and effective operation of Spot and Spot Arm. As such, to Become an Authorized Operator, you will need to learn information from those two sources. The essential parts of the safety and operation information detailed in the manuals "Spot Instructions for Use" and "Spot Arm Information for Use" are linked to below. Additionally, to become an Authorized Operator, you will need to learn the rules regarding the operation of OUR Spot specifically in OUR campus spaces/offices -- that information can be found in Lab Policy for Operating Spot.
 
+INTRODUCTION TO SPOT
+1. High level overview of Spot. This is only general information, and is an introduction to the topics you will learn more about below. [About the Spot Robot](https://support.bostondynamics.com/s/article/About-the-Spot-robot)
+
 SAFETY
 1. Key Terminology, Legend, and Schematic -- Section 1.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
-2. Spot Safety Instructions 
-[Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
- - 2.1 Spot Status Lights -- Section 5.1.2 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+2. Spot Safety Instructions
+ - PART 1: [Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
+ - PART 2: Spot Status Lights -- Section 5.1.2 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 3. Spot Arm Terminology -- Section 6.1 of [Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf) 
 4. Spot Arm Safety and Risk Assessment -- Section 2.4 of [Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf) 
 5. Spot Risk Assessment Overview -- Section 2.9.1 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
@@ -12,10 +15,15 @@ SAFETY
 6. [Unboxing Spot Arm](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing)
 7. Restrictions on the Environments -- Section 2.8 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 8. Obstacle Avoidance -- Section 2.7 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
-9. Battery Setup, Charging, and Dangers -- Section 4.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+9. Battery Setup, Charging, and Dangers
+
+ - PART 1 Battery Setup, Charging, and Dangers -- Section 4.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+ - PART 2 (until "troubleshooting and maintenance") [Spot Battery and charging system](https://support.bostondynamics.com/s/article/Introduction-to-the-Spot-battery-and-charger)
+
 
 OPERATION
-1. [Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
+1. [Spot Controller](https://support.bostondynamics.com/s/article/Spot-controller)
+[Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
 
 OPTIONAL OPERATION GUIDE:
 1. [Detailed Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts)
