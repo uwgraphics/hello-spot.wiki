@@ -95,7 +95,7 @@ Review the following lab-specific procedures:
 
 Safety decisions are based on the judgement of the operator. All authorized operators are expected to understand the risks and limitations of the Spot platform and operate the robot accordingly.
 
-# Assessment
+<!-- # Assessment
 Schedule a time with an authorized operator to demonstrate operation of the robot. 
 Test-out should consist of the following, without authorized operator assistance but with access to all Boston Dynamics and wiki resources:
 1. Start up the robot.
@@ -105,6 +105,6 @@ Test-out should consist of the following, without authorized operator assistance
 5. Grab an object off the floor, starting from approximately 10 feet away. 
 6. Rotate through all robot cameras and position robot such that operator is in each camera's field of view.
 7. Use at least one of the autonomous operation methods (autonomous grab, door opening, or travel to selected point)
-8. (OPTIONAL) Bring the robot up and down a set of stairs. 
+8. (OPTIONAL) Bring the robot up and down a set of stairs.  
 
-This test-out should take at least half an hour to allow for adequate familiarization with the robot. 
+This test-out should take at least half an hour to allow for adequate familiarization with the robot. -->
