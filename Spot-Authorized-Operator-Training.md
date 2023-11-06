@@ -1,3 +1,5 @@
+# Required Learning Materials
+
 The Spot and Spot Arm are delivered with detailed and comprehensive Manuals that provide all the information pertaining to the safe and effective operation of Spot and Spot Arm. As such, to Become an Authorized Operator, you will need to learn information from those two sources. The essential parts of the safety and operation information detailed in the manuals "Spot Instructions for Use" and "Spot Arm Information for Use" are linked to below. Additionally, to become an Authorized Operator, you will need to learn the rules regarding the operation of OUR Spot specifically in OUR campus spaces/offices -- that information can be found in Lab Policy for Operating Spot.
 
 INTRODUCTION TO SPOT
