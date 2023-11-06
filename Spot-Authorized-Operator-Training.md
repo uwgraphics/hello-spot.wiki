@@ -19,15 +19,28 @@ SAFETY
 
  - PART 1 Battery Setup, Charging, and Dangers -- Section 4.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
  - PART 2 (until "troubleshooting and maintenance") [Spot Battery and charging system](https://support.bostondynamics.com/s/article/Introduction-to-the-Spot-battery-and-charger)
+10. Stopping Spot -- Section 5.4 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+11. Safety of Navigating Stairs -- Section 5.9 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+12. Recovering from a Fall -- section 5.10 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+13. Recommended safety practices during Spot operation -- Section 5.12 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 
 
 OPERATION
 1. [Spot Controller](https://support.bostondynamics.com/s/article/Spot-controller)
-[Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
+2. [Spot Startup and Shutdown Procedures](https://support.bostondynamics.com/s/article/Startup-Procedure)
+3. [Spot Operational Basics](https://support.bostondynamics.com/s/article/Spot-on)
+4. Stopping Spot (linked under "Safety" section as well) -- Section 5.4 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+5. Changing Spot's Mode of Operation -- Section 5.5 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+6. Driving with Remote Control -- Section 5.7.1 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+7. Navigating Stairs (linked under "Safety" section as well) -- Section 5.9 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+8. [Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
 
 OPTIONAL OPERATION GUIDE:
 1. [Detailed Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts)
 2. If you will be attaching payloads or accessories to Spot, you MUST read Section 4.2 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+3. [Preventative Maintenance For Spot](https://support.bostondynamics.com/s/article/Preventative-maintenance-for-Spot)
+4. [Spot Network Setup](https://support.bostondynamics.com/s/article/Spot-network-setup)
+5. [Getting Started With Autowalk](https://support.bostondynamics.com/s/article/Getting-Started-with-Autowalk)
 
 
 
