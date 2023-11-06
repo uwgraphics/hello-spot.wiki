@@ -36,7 +36,7 @@ OPERATION
 7. Navigating Stairs (linked under "Safety" section as well) -- Section 5.9 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 8. [Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
 
-OPTIONAL OPERATION GUIDE:
+OPTIONAL OPERATION READINGS:
 1. [Detailed Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts)
 2. If you will be attaching payloads or accessories to Spot, you MUST read Section 4.2 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 3. [Preventative Maintenance For Spot](https://support.bostondynamics.com/s/article/Preventative-maintenance-for-Spot)
