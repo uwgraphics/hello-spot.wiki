@@ -29,12 +29,12 @@ The Lab Rules and Policy concerning the use of Spot are guided by the following 
 	1. Logging will help us trace back to when things were OK to figure out when problems occurred.
 4. You must have printed procedures handy before beginning to use Spot. Additionally, as stated in the Manual, when you begin a spot session, the operator should inspect the robot to make sure there is no damage, and follow all procedures in the Manual thereafter. 
 5. As stated in the manual, the batteries must be removed at the end of a session or only left inside the robot if connected to Shore Power. Additional details are in the Manual.
-	1. **This is very critical- batteries can be ruined by leaving them in the robot.**
+	1. **This is very critical- batteries can be ruined by leaving them in the robot -- EVEN WHEN THE ROBOT IS OFF.**
 	2. "I am leaving it in the robot because I expect to come back in a few minutes" leads to problems if you get interrupted and don't come back to it. 
 6. At the end of the session, the spot should be put back in the back of the room, in a location that's not in the way of others. If you notice Spot is in the way of someone, work with them to find a better location: "be a decent human being that cares about their lab mates and recognizes that a new robot in the lab takes time to adjust to for everyone"
 	1. Only put Spot in the box if you intend to transport it. Otherwise, the next person will be forced to find or wait for a second Authorized Operator just to get the spot out of the box.
 	2. As with any robot, unauthorized users must never touch the robot. The robot should be maintained and cleaned as defined in the Manual. 
-7. At the end of the session, the batteries should be left in the same state you found them. The manual does not state specific battery charging practices, but to not hinder others, it's polite to leave batteries charged rather than make the next person charge them.
+7. At the end of the session, the batteries should be left ready for use by the next person -- charged >80%. The manual does not state special charging guidelines, but to not hinder others, it's polite to leave batteries charged rather than make the next person charge them.
 	1. Unless we learn otherwise, we should treat the batteries as any LiPo battery found in electronic devices. We understand that all LiPo batteries degrade with time and charge cycles -- normal wear and tear. Care should be taken to use both batteries in a balanced manner as to not cause disproportionate wear and tear on a single battery.
 	2. As with any LiPo battery, it's best to not keep batteries plugged into the charger to avoid unnecessary degradation. Please disconnect from charger if you're leaving for the day and the battery is full or nearly fully (>80%).
 8. At the end of the session, the controller should be recharged.
@@ -42,35 +42,19 @@ The Lab Rules and Policy concerning the use of Spot are guided by the following 
 10. As an Authorized Operator, you know to follow the official BD guidances
 11. All operators are required to stay "current" with announcements in the "spot" slack channel.
 
-13. Be a decent lab mate:  
+12. Be a decent lab mate:  
 	1. If you "modify" the robot (attach a payload, hook something to the gripper, ...), again, be a decent lab mate and coordinate with the rest of the lab mates. Ideas: make the attachment easily removeable, or design it in a way such that it does not get in the way of others' work.
     2. Don't use the robot unless you have enough time to "clean up" properly
     3. As with any robot, do not make software updates unless you have coordinated with the rest of the lab mates. If you do make updates, schedule it at a time that works well for others. It's probably unwise to update any software in the midst of an experiment (so that different parts of an experiment are done with different software versions). (exceptions for things that are urgent)
+    4. At the end of the session, the spot should be put back in the back of the room, in a location that's not in the way of others.
 
-17. Operators are allowed (encouraged?) to become part of the BD online support community, however, someone should not make an "official support request" unless "authorized". If you make a support request, inform the channel.
+13. Operators are encouraged to become part of the BD online support community (login required), however, please coordinate with others before making an "official support request".
 	1. We have had problems in the past where multiple communications with a vendor got things confused. If you want to ask them something, (1) make sure that someone else hasn't already asked (2) let everyone else know that you have asked and (3) keep everyone else informed.
-18. You should understand the 2 meter rule well enough to know why/when it is OK to violate it.
-
-Return tools to spot
-Have spot tools
-
-Things that are probably 
-
-The reality of the 2 meter rule...
+14. The reality of the 2 meter rule...
 BD says "stay 2 meters away". This is often impractical. A more realistic rule: a person should only be within 2 meters of the robot if they are paying close attention to it. They should only be closer to it if they are pretty confident they know what the robot will do (and are paying close attention). This is still not "safe" - since the robot could decide it needs to take a few quick steps to rebalance itself at any time. But if you have knowledge of the robot "i understand it's rebalancing" and what it is doing "it's just standing there" and awareness "but I'm still keeping my eyes on it to make sure it doesn't decide to step towards me" - it's probably OK.
-
-## Notes for the BD Stuff
-1. Preparing for Spot
-2. As an operator, you should know the pinch points (and other safety things)
-3. The roll over stuff still applies with the arm - it's just that the robot goes on its side, not completely on its back
-4. The "battery maintanance section" is not "optional" (but it is OK to skim - be aware)
-5. With the readings we should distinguish "read carefully", "be aware of" and "optional"
+15. Follow the Manual, the Rules, and be safe. If it's questionable, err on the side of caution.
 
 
-Because Spot batteries are Lithium Ion (access the [Spot Battery Safety Data Sheet (SDS)](https://support.bostondynamics.com/s/article/Spot-Battery-SDS) here) we recommend developing battery safety, charging and storage policies that align with the local and state regulations regarding batteries of this type. If your business has a Safety Officer, this may be a good place to start.
 
-You may want to consider assigning a designated area for battery charging and overnight storage. Here, you could clearly post your policies around battery charging, safety and storage for the benefit of your team and those working within your facility. More information on battery safety and storage will follow in this _Getting Started with Spot_ series.
 
-Read this again:
-Always remove the battery when Spot is not in use unless the robot is connected to shore power or sitting on a powered Spot Dock (even if the robot is powered off). Batteries left in the robot while not in use will continue to discharge, even when the robot is powered off. Batteries left in a robot for more than 24 hours may be damaged beyond repair.
 
