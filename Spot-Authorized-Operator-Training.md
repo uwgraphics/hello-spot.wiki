@@ -36,6 +36,7 @@ OPERATION
 6. Driving with Remote Control -- Section 5.7.1 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 7. Navigating Stairs (linked under "Safety" section as well) -- Section 5.9 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 8. [Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
+9. Read the section in the Wiki on "Lessons Learned" to give you a head start on tacit knowledge acquired by lab members.
 
 OPTIONAL OPERATION READINGS:
 1. [Detailed Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts)
