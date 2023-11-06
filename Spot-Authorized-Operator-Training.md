@@ -45,13 +45,7 @@ OPTIONAL OPERATION READINGS:
 5. [Getting Started With Autowalk](https://support.bostondynamics.com/s/article/Getting-Started-with-Autowalk)
 
 
-
-
-
-
-
-
-Unboxing: Getting Spot into and out of its box.
+*** THIS CONCLUDES THE SAFETY AND OPERATION INFORMATION YOU NEED TO LEARN ***
 
 
 # Familiarization:
