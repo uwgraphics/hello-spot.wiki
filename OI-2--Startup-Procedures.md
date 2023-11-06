@@ -1,7 +1,6 @@
 # OI 2 - Startup Procedures
 Derived from Reference (a)
 
-⚠ **CAUTION** ⚠ Do NOT operate Spot with less than two people present. This robot is not human-safe and can cause injury if improperly operated.
 
 ⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
 
