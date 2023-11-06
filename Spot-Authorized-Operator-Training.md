@@ -87,15 +87,11 @@ Review the following lab-specific procedures:
 
 [OI 8 - Lessons Learned](https://github.com/uwgraphics/hello-spot/wiki/OI-8-%E2%80%90-Lessons-Learned) This OI will be continuously updated as we gain more operational experience with the robot. 
 
-# Robot Safety
-
+<!-- # Robot Safety
 [Spot Handling and Indicators](https://youtu.be/CB5MVNOqxv0?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
-
 [Spot Battery and Charging](https://youtu.be/zWtQEAg4O58?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
-
 [Spot Operational Safety](https://youtu.be/hAJpHUf6xOE?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
-
-Safety decisions are based on the judgement of the operator. All authorized operators are expected to understand the risks and limitations of the Spot platform and operate the robot accordingly.
+Safety decisions are based on the judgement of the operator. All authorized operators are expected to understand the risks and limitations of the Spot platform and operate the robot accordingly. -->
 
 <!-- # Assessment
 Schedule a time with an authorized operator to demonstrate operation of the robot. 
