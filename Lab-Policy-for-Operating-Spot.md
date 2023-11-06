@@ -14,22 +14,22 @@ The Lab Rules and Policy concerning the use of Spot are guided by the following 
 
 
 ## Rules
-1. The spot may only be touched by an "authorized operator". An authorized operator is someone who has followed the steps outlined in the section "Becoming an Authorized Operator"
-	1. Some one who understand the robot - and what can go wrong, and how to deal with the contingencies - should be present in case something happens.
-	2. It is important that someone who knows not only the "robot" (how to operate it safely) but also our protocols (how to be polite to future users, how to care for the battery,) is there to make sure the protocols are followed
-	3. Even if the robot is powered off, there is the possibility for danger to people (pinch points when carrying it), the robot (banging it, caring for the battery)
-    4. If the robot needs to be moved, please coordinate with an Authorized Operator, and they will move the robot potentially with your assistance once they explain to you the safety considerations involved with moving the Spot.
+1. The spot may only be touched by an "Authorized Operator". An authorized operator is someone who has followed the steps outlined in the section "Becoming an Authorized Operator" and therefore gained the privilege to operate the robot.
+	1. In other words, they are someone who understands the robot - and what can go wrong, and how to deal with the contingencies - should be present in case something happens.
+	2. It is important that the Authorized Operator knows not only the "robot" (how to operate it safely) but also our protocols (how to be polite to future users, how to care for the battery,) and is there to make sure the protocols are followed.
+	3. Even if the robot is powered off, there is the possibility for danger to Authorized Operators (pinch points when carrying it) and the robot (banging it, caring for the battery)
+    4. If the robot needs to be moved, please coordinate with an Authorized Operator, and they will move the robot. They may potentially ask for your assistance once they explain to you the safety considerations involved with transporting the Spot: weight, pinch points. If you are asked to help, please care for the hardware as you would for any piece of lab equipment.
 
-2. There should always be the appropriate number of people present as dictated by the Manual: [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+2. There should always be the appropriate number of people present as dictated by the Manual: [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf). Additionally, you should be operating the spot according to the safety information and guidelines detailed in the Manual.
 	1. According to the Manual, lifting the robot requires two people
     2. According to the Manual, Rolling the robot requires one person
-	2. In an emergency, call 911. If someone or something gets hurt, notify the rest of the lab and take appropriate action according to UW Madison policy for work-related injury. 
+	3. In an emergency, call 911. If someone or something gets hurt, notify the rest of the lab and take appropriate action according to UW Madison policy for work-related injury. 
 
 3. Every use of the spot should be logged
 	1. Logging will help us trace back to when things were OK to figure out when problems occurred.
 4. You must have printed procedures handy before beginning to use Spot. Additionally, as stated in the Manual, when you begin a spot session, the operator should inspect the robot to make sure there is no damage, and follow all procedures in the Manual thereafter. 
-5. As stated in the manual, the batteries must be removed at the end of a session or only left inside the robot if connected to Shore Power. Additional details are in the readings for Authorized Operator training.
-	1. This is very critical- batteries can be ruined by leaving them in the robot.
+5. As stated in the manual, the batteries must be removed at the end of a session or only left inside the robot if connected to Shore Power. Additional details are in the Manual.
+	1. *This is very critical- batteries can be ruined by leaving them in the robot.*
 	2. "I am leaving it in the robot because I expect to come back in a few minutes" leads to problems if you get interrupted and don't come back to it. 
 6. At the end of the session, the spot should be put back in the back of the room, in a location that's not in the way of others. If you notice Spot is in the way of someone, work with them to find a better location: "be a decent human being that cares about their lab mates and recognizes that a new robot in the lab takes time to adjust to for everyone"
 	1. Only put Spot in the box if you intend to transport it. Otherwise, the next person will be forced to find or wait for a second Authorized Operator just to get the spot out of the box.
