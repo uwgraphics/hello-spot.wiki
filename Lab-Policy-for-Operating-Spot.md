@@ -29,25 +29,24 @@ The Lab Rules and Policy concerning the use of Spot are guided by the following 
 	1. Logging will help us trace back to when things were OK to figure out when problems occurred.
 4. You must have printed procedures handy before beginning to use Spot. Additionally, as stated in the Manual, when you begin a spot session, the operator should inspect the robot to make sure there is no damage, and follow all procedures in the Manual thereafter. 
 5. As stated in the manual, the batteries must be removed at the end of a session or only left inside the robot if connected to Shore Power. Additional details are in the Manual.
-	1. *This is very critical- batteries can be ruined by leaving them in the robot.*
+	1. **This is very critical- batteries can be ruined by leaving them in the robot.**
 	2. "I am leaving it in the robot because I expect to come back in a few minutes" leads to problems if you get interrupted and don't come back to it. 
 6. At the end of the session, the spot should be put back in the back of the room, in a location that's not in the way of others. If you notice Spot is in the way of someone, work with them to find a better location: "be a decent human being that cares about their lab mates and recognizes that a new robot in the lab takes time to adjust to for everyone"
 	1. Only put Spot in the box if you intend to transport it. Otherwise, the next person will be forced to find or wait for a second Authorized Operator just to get the spot out of the box.
-	2. As with any robot, unauthorized users must not ever touch the robot. The robot should be maintained and cleaned as defined in the Manual. 
+	2. As with any robot, unauthorized users must never touch the robot. The robot should be maintained and cleaned as defined in the Manual. 
 7. At the end of the session, the batteries should be left in the same state you found them. The manual does not state specific battery charging practices, but to not hinder others, it's polite to leave batteries charged rather than make the next person charge them.
 	1. Unless we learn otherwise, we should treat the batteries as any LiPo battery found in electronic devices. We understand that all LiPo batteries degrade with time and charge cycles -- normal wear and tear. Care should be taken to use both batteries in a balanced manner as to not cause disproportionate wear and tear on a single battery.
-	2. As with any LiPo battery, it's best to not keep batteries plugged into the charger to avoid unnecessary degradation. Please disconnect from charger if you're leaving for the day and see the battery is full or nearly fully (>80%).
-8. At the end of the session, the controller should be recharged. ~~if it has less than 3 hours of battery life left. It is the responsibility of the person of the user not only to charge the battery when they are done, but also to take the controller off charging when it is done charging (or confirming that the next user has done so).~~
-	1. When someone comes to use the robot, they should expect the controller to be charged enough to outlast the robot batteries.
-9. **We need to consider scheduling - reserving the robot and priorities**
-10. **Follow the official BD guidance**
-11. All operators are required to stay "current" with announcements in the "spot" slack channel. 
-12. Do not make software updates unless you are explicitly authorized to do so. If you do make updates, schedule it at a time that works well for others - do not do it in the midst of an experiment (so that different parts of an experiment are done with different software versions). (exceptions for things that are urgent)
-13. **We need to think about how to "maintain" the batteries (make sure they get recharged periodically)**
-14. Even if you use one battery, be sure to check the other as well.
-15. If you "modify" the robot (attach a payload, hook something to the gripper, ...) - **should you take it off or not**
-	1. understanding who is using it next, and leave the robot how they are likely to want it
-16. Don't use the robot unless you have enough time to "clean up" properly 
+	2. As with any LiPo battery, it's best to not keep batteries plugged into the charger to avoid unnecessary degradation. Please disconnect from charger if you're leaving for the day and the battery is full or nearly fully (>80%).
+8. At the end of the session, the controller should be recharged.
+9. As with any other robot, if there is another person needing to use Spot, please coordinate with them. If there are issues, then as always, higher priority tasks should get more robot-time.
+10. As an Authorized Operator, you know to follow the official BD guidances
+11. All operators are required to stay "current" with announcements in the "spot" slack channel.
+
+13. Be a decent lab mate:  
+	1. If you "modify" the robot (attach a payload, hook something to the gripper, ...), again, be a decent lab mate and coordinate with the rest of the lab mates. Ideas: make the attachment easily removeable, or design it in a way such that it does not get in the way of others' work.
+    2. Don't use the robot unless you have enough time to "clean up" properly
+    3. As with any robot, do not make software updates unless you have coordinated with the rest of the lab mates. If you do make updates, schedule it at a time that works well for others. It's probably unwise to update any software in the midst of an experiment (so that different parts of an experiment are done with different software versions). (exceptions for things that are urgent)
+
 17. Operators are allowed (encouraged?) to become part of the BD online support community, however, someone should not make an "official support request" unless "authorized". If you make a support request, inform the channel.
 	1. We have had problems in the past where multiple communications with a vendor got things confused. If you want to ask them something, (1) make sure that someone else hasn't already asked (2) let everyone else know that you have asked and (3) keep everyone else informed.
 18. You should understand the 2 meter rule well enough to know why/when it is OK to violate it.
