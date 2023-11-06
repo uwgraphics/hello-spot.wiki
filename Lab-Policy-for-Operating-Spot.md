@@ -17,9 +17,10 @@
 4. Before powering on the robot, tell all bystanders not to touch the robot while it is powered on, and to maintain a 2 meter distance when possible. Inform all bystanders that the Spot is not a human-safe robot, and point out pinch points (arm and legs).
 5. Ensure that you will have enough time to clean up properly after using the Spot.
 6. Make sure you are current with the #spot channel on Slack.
+7. All Spot use must be performed in accordance with the applicable lab procedure. Lab procedures supersede general Boston Dynamics support procedures.
 
 ## During Use
-1. The Spot may not leave the lab unless two authorized users are present, and the outting has been cleared with the #spot channel on Slack, and has Prof. Gleicher's approval.
+1. The Spot may not leave the lab unless two authorized users are present, and the outing has been cleared with the #spot channel on Slack and has Prof. Gleicher's approval.
 2. The Spot may only be touched in the presence of an authorized operator, even if it is powered off.
 3. The Spot may not be touched while its motors are powered on unless a motor lockout is engaged.
 4. All users should attempt to maintain a 2 meter distance from the robot when it is powered on. A user should only be within two meters of the robot when they are paying close attention to it.
