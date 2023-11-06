@@ -8,12 +8,13 @@ SAFETY
 2. Spot Safety Instructions
  - PART 1: [Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
  - PART 2: Spot Status Lights -- Section 5.1.2 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
+- PART 3: [Unboxing Spot Arm](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing)
 3. Spot Arm Terminology -- Section 6.1 of [Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf) 
 4. Risk Assessments
 - Spot Risk Assessment Overview -- Section 2.9.1 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 - Spot Arm Safety and Risk Assessment -- Section 2.4 of [Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf) 
 5. Spot Arm Safety Features -- Section 3 of [Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf)
-6. [Unboxing Spot Arm](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing)
+
 7. Restrictions on the Environments -- Section 2.8 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 8. Obstacle Avoidance -- Section 2.7 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 9. Battery Setup, Charging, and Dangers
