@@ -36,11 +36,12 @@
 ## After Use
 1. Put the Spot in its designated storage place (marked by **TBD**). It is best to walk the Spot to this place before powering it off.
 2. After powering off and putting away the robot, log the end time of your usage in the paper usage log.
-3. **Batteries must be removed at the end of a session.** If you will be around while it charges, charge the battery to full before putting it away. Do not leave the battery charging overnight.
+3. **Batteries must be removed at the end of a session.** If you will be around while it charges, charge the battery to full before putting it away. Do not leave the battery charging overnight. If you leave the battery uncharged (because you are leaving), coordinate to get it charged.
 4. Plug in the controller to the USB-C cable next to the paper usage log. The controller can stay plugged in when not in use.
-5. Do not place the Spot in its storage box unless you intend to transport it.
+5. Do not place the Spot in its storage box unless you intend to transport it (or know that the next user needs it in the box).
+6. Be present when charging the battery. If you know the battery is uncharged and you are around the lab when no one is using it, charge it.  (charging the battery should be done only by authorized users).
 
 ## Outside of use
 1. Coordinate with other Spot users about usage. Be considerate of others' deadlines / needs.
-2. Coordinate with other Spot users about any hardware modifications to the robot (e.g. adding a gripper, changing sensors) to make sure that your modification is compatible with their use cases.
-3. Do not make software updates to the Spot without checking with all other authorized users who may be effected (i.e. everybody using the API).
+2. Coordinate with other Spot users about any hardware modifications to the robot (e.g. adding a gripper, changing sensors) to make sure that your modification is compatible with their use cases. Try to leave the robot in the state that the next user will want it in.
+3. Do not make software updates to the Spot (or the controller) without checking with all other authorized users who may be effected (i.e. everybody using the API) and receiving permission from the PI. Announce changes before and after they are applied.
