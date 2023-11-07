@@ -10,6 +10,13 @@
 8. Think as a community of robot users
 
 # Rules and Guidelines
+
+## Overall Rules
+1. There must be at least one **authorized user** present when Spot is handled (even if it is powered off).
+2. Authorized users must have completed the required reading and received authorization from the PI.
+3. The Boston Dynamics procedures and safety instructions should be followed (authorized users will be familiar with them). Lab policies extend these. 
+4. Authorized users are expected to stay current with the Slack channel and Wiki updates.  
+
 ## Before Use
 1. Before powering on the robot, log your usage in the paper usage log.
 2. Ensure that printed operating procedures are handy before using the Spot.
