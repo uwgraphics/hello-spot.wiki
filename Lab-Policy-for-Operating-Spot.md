@@ -47,6 +47,7 @@
 4. Plug in the controller to the USB-C cable next to the paper usage log. The controller can stay plugged in when not in use.
 5. Do not place the Spot in its storage box unless you intend to transport it (or know that the next user needs it in the box).
 6. Be present when charging the battery. If you know the battery is uncharged and you are around the lab when no one is using it, charge it.  (charging the battery should be done only by authorized users).
+7. If anything unusual happens, or there are any problems, note it in the slack channel and inform the PI. 
 
 ## Outside of use
 1. Coordinate with other Spot users about usage. Be considerate of others' deadlines / needs.
