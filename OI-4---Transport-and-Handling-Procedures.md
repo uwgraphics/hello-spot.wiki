@@ -21,8 +21,54 @@ Developed from Reference (f)
 ⚠ **CAUTION** ⚠ Robot cannot fully roll over if Spot Arm is installed. Rolling the robot with the Spot Arm will leave the robot on its side, not its back. Maintain caution when working with a partially rolled robot.
 
 ### OI 4.2.1 Safe Rolling
+⚠ **CAUTION** ⚠ Ensure that only the fabric handles on the hips are used to rotate the robot. Rotating with any other point can cause hands to get caught in pinch points.
+
+⚠ **CAUTION** ⚠ The Spot Arm prevents the robot from rolling all the way over. Only roll the robot until it is on its side and the arm is resting on the ground.
+
+1. Ensure that adequate space is around the robot. The robot needs approximately 3 square feet to be manually rolled, and the operator must be able to step around the robot.
+
+2. If rolling robot onto its side:
+    1. Ensure the Velcro strap is in place on the Spot Arm.
+    2. Grab both handles on the opposite side of the robot from where you are standing.
+    3. Position both feet against the robot's feet on the side you are standing on.
+    4. Using your feet to brace the robot, lift the robot and roll it to 90 degrees. Allow the hip motors to move as needed.
+⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement.
+    5. With the robot at 90 degrees, pause. Re-orient handles, feet, and robot joints such that the robot can safely be rolled past vertical and come to rest on the arm. The recommended method is to re-orient joints so that the handles are now slowing the rate of descent onto the ground rather than causing it.
+    6. With the robot fully on its side, re-orient any joints, particularly on the arm, so that the robot is stable. The final configuration should look like the images below.
+
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/fd34ea3b-1b03-4e65-8e7d-513795cf8f87)
+
+    
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7d00ec36-3aad-4982-81c9-cb53fe58ced3)
+
+3. If rolling Spot back onto its belly:
+    1. Ensure the Velcro strap is in place on the Spot Arm.
+    2. Grab both handles on the opposite side of the robot from where you are standing.
+    3. Position both feet against the robot feet on the ground.
+    4. Carefully lift the robot to 90 degrees, then pause. 
+⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement. Ensure that operator safety is maintained while manipulating joints.
+    5. Carefully manipulate joints as needed to get the robot past the pivot point. It may be necessary to keep feet braced against the robot feet until the robot is well past vertical.
+    6. Pause as needed to reset and move to a safe position to lower the robot the rest of the way to the ground. 
+    7. Lower the robot into the 'sit' position. 
+    8. Grab the back legs by the handles, lift, and rotate hip joints inwards to bring the robot chassis into full contact with the ground.
+    9. Grab the front legs by the handles, lift, and rotate hip joints inwards to bring the robot chassis into full contact with the ground.
+    10. Re-orient the arm as needed to ensure that it is in the 'stowed' position. 
+
+4. Check over the robot to make sure all limbs are in a neutral state and not unduly stressed.
 
 ### OI 4.2.2 Rolling using Robot Controller
+
+1. Ensure that the robot is fully powered on and active.
+2. Ensure that the robot has 2m of clear space around it - the robot may roll to either side.
+    1. If rolling the robot onto its side, make sure the robot is in the 'sit' position.
+    3. Open the battery menu on the tablet and select the 'Roll Over' button as shown in the image below.
+
+    ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/ffb6014d-3671-4d91-af46-8477765458b0)
+
+    3. If rolling the robot onto its belly, use the 'Self Right' button instead of the 'Roll Over' button.
+
+4. Check over the robot to make sure all limbs are in a neutral state and not unduly stressed. DO NOT manipulate the robot until the motor lockout is engaged or the robot is powered down.
+
 
 ## OI 4.3 Transporting Spot
 ### OI 4.3.1 Transporting Spot Within the Computer Sciences Building
