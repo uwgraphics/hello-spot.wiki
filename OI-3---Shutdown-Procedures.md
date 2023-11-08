@@ -15,8 +15,9 @@
 4. Engage the motor lockout button. The button should turn off from slowly flashing red. The power button should remain blue.
 5. Power off the robot by pressing and holding the power button for two seconds.
 6. Select controller's Disconnect option.
-7. Return the robot to its case per [OI 4.5](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-44-unboxing-spot-with-arm)
+7. Return the robot to its case per [OI 4.5](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-44-unboxing-spot-with-arm) if robot is not being stored in the designated lab location.
 8. Enter the time the robot was put away on the Spot Usage Log.
+9. Set up batteries so that they are fully charged for the next user.
 
 ## OI 3.2 - Tablet Controller Shutdown
 1. Lock the tablet with the button shown below
