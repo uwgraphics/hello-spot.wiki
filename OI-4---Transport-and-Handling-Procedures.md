@@ -32,7 +32,9 @@ Developed from Reference (f)
     2. Grab both handles on the opposite side of the robot from where you are standing.
     3. Position both feet against the robot's feet on the side you are standing on.
     4. Using your feet to brace the robot, lift the robot and roll it to 90 degrees. Allow the hip motors to move as needed.
-⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement.
+
+    ⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement.
+
     5. With the robot at 90 degrees, pause. Re-orient handles, feet, and robot joints such that the robot can safely be rolled past vertical and come to rest on the arm. The recommended method is to re-orient joints so that the handles are now slowing the rate of descent onto the ground rather than causing it.
     6. With the robot fully on its side, re-orient any joints, particularly on the arm, so that the robot is stable. The final configuration should look like the images below.
 
@@ -46,7 +48,9 @@ Developed from Reference (f)
     2. Grab both handles on the opposite side of the robot from where you are standing.
     3. Position both feet against the robot feet on the ground.
     4. Carefully lift the robot to 90 degrees, then pause. 
-⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement. Ensure that operator safety is maintained while manipulating joints.
+    
+    ⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement. Ensure that operator safety is maintained while manipulating joints.
+
     5. Carefully manipulate joints as needed to get the robot past the pivot point. It may be necessary to keep feet braced against the robot feet until the robot is well past vertical.
     6. Pause as needed to reset and move to a safe position to lower the robot the rest of the way to the ground. 
     7. Lower the robot into the 'sit' position. 
