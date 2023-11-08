@@ -27,12 +27,12 @@ Derived from Reference (a)
 2. Once the lights on the front of the robot are flashing rainbow and fans ramp down, connect the controller as follows:
     1. Power on the controller and open the Spot app.
     2. Select the appropriate network to control the robot. See [OI 6](/OI%206%20-%20Network%20Configuration.md) for network configuration information.
-    3. Select the Spot from the list of available WiFi networks. The Spot should appear as (INSERT NAME HERE).
+    3. Select the Spot from the list of available WiFi networks. 
     4. Enter the user name and password:
        1. Username: admin
        2. Password: bn537eyexetcd
     5. Select "Power On" on the controller.
-3. Enable motor power by pressing the motor lockout button on the rear of the robot. Ensure any bystanders are clear of the robot and operators are attentive. Spot could now move unexpectedly and is considered an active robot.
+3. Enable motor power by pressing the motor lockout button on the rear of the robot, disabling the motor lockout. Ensure any bystanders are clear of the robot and operators are attentive. Spot could now move unexpectedly and is considered an active robot.
 4. Once the motor lockout button is flashing red, turn motor power on using the tablet.
     1. Select the power icon, then slide the motor power toggle to 'on'. The button will flash faster, then turn solid red. This indicates that motors are fully powered on and the robot is ready for use. 
     
