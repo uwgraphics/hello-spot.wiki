@@ -10,7 +10,7 @@ Derived from Reference (a)
 1.  Perform pre-startup inspection of the robot. This should include inspection of all robot body panels, inspection of cameras, and inspection of the battery and battery compartment. If arm is installed on Spot, check that all joints and the manipulator/gripper assembly show no signs of visible damage.
 2.  If nothing appears abnormal, proceed to the remaining startup steps. If any abnormalities are found, correct them before proceeding.
 3.  Confirm that the software versions shown on the robot and controller match.
-4.  Make an entry in the Spot Usage Log on the clipboard near the robot.
+4.  Make an entry in the Spot Usage Log provided.
 5.  Unplug the robot from Ethernet, power, and any other connections and properly reinstall port covers.
 6.  Ensure all bystanders are aware the robot is being activated. If necessary, cordon off an area for the robot to operate in.
 
