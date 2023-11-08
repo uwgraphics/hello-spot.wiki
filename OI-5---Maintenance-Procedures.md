@@ -28,4 +28,17 @@
 5. OPTIONAL: Roll the robot back over, using safe rolling per [OI 4.2.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-421-safe-rolling).
 
 ### OI 5.1.3 - Hot Swapping Battery
+1. Roll the robot onto its side.
+    1. If using the tablet controller, roll per [OI 4.2.2](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-422-rolling-using-robot-controller).
+    2. If using safe rolling, roll per [OI 4.2.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-421-safe-rolling).
+
+2. Once the robot is on its back, connect the shore power cable to the robot.
+
+3. Remove the discharged battery per [OI 5.1.2](https://github.com/uwgraphics/hello-spot/wiki/OI-5---Maintenance-Procedures#oi-512---removing-battery).
+
+4. Install the charged battery per [OI 5.1.1](https://github.com/uwgraphics/hello-spot/wiki/OI-5---Maintenance-Procedures#oi-511---installing-battery).
+
+5. Remove the shore power cable.
+
+6. Roll the robot back over, preferably using the tablet controller per [OI 4.2.2](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-422-rolling-using-robot-controller). If needed, it is acceptable to roll the robot with Safe Rolling per [OI 4.2.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-421-safe-rolling). If doing so, ensure the motor lockout is engaged before rolling robot.
 
