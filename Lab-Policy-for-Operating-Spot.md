@@ -16,22 +16,26 @@
 2. Authorized users must have completed the required reading and received authorization from the PI.
 3. The Boston Dynamics procedures and safety instructions should be followed (authorized users will be familiar with them). Lab policies extend these. 
 4. Authorized users are expected to stay current with the Slack channel and Wiki updates.  
+5. The Spot may only be touched in the presence of an authorized operator, even if it is powered off. The controller (and robot) should only be powered when an authorized operator is present.
 
-## Before Use
+## Preparing for Use
 1. Before powering on the robot, log your usage in the paper usage log.
 2. Ensure that printed operating procedures are handy before using the Spot.
-3. Before powering on the robot, inspect the robot to make sure that there is no damage.
-4. Before powering on the robot, tell all bystanders not to touch the robot while it is powered on, and to maintain a 2 meter distance when possible. Inform all bystanders that the Spot is not a human-safe robot, and point out pinch points (arm and legs).
-5. Ensure that you will have enough time to clean up properly after using the Spot.
-6. Make sure you are current with the #spot channel on Slack.
-7. All Spot use must be performed in accordance with the applicable lab procedure. Lab procedures supersede general Boston Dynamics support procedures.
+3. Check the battery charge. If the battery you are not using is not charged, consider this as an opportunity to charge it.
+4. Ensure that you will have enough time to clean up properly after using the Spot.
+5. Make sure you are current with the #spot channel on Slack.
+6. Follow the Boston Dynamics Startup Procedures. This includes inspecting the robot and battery. 
+7. If possible have someone help with rolling the robot to install the battery.
+8. Before powering on the robot, tell all bystanders not to touch the robot while it is powered on, and to maintain a 2 meter distance when possible. Inform all bystanders that the Spot is not a human-safe robot, and point out pinch points (arm and legs).
+9. If you intend to power up the robot while it is lying on its side (to install the battery) you should leave enough space around the robot for it to "self-right".
 
 ## During Use
-1. The Spot may not leave the lab unless two authorized users are present, and the outing has been cleared with the #spot channel on Slack and has Prof. Gleicher's approval.
-2. The Spot may only be touched in the presence of an authorized operator, even if it is powered off.
-3. The Spot may not be touched while its motors are powered on unless a motor lockout is engaged.
-4. All users should attempt to maintain a 2 meter distance from the robot when it is powered on. A user should only be within two meters of the robot when they are paying close attention to it.
-5. When trying something new (with the controller or via the API), inform all bystanders and maintain a 2 meter distance from the robot.
+1. At least one authorized user must be present. (this bears repeating)
+2. The Spot may not leave the lab unless two authorized users are present, and the outing has been cleared with the #spot channel on Slack and has Prof. Gleicher's approval.
+3. All users should attempt to maintain a 2 meter distance from the robot when it is powered on. A user should only be within two meters of the robot when they are paying close attention to it.
+4. It is the operator's responsibility to warn bystanders, and keep them an appropriate distance from the robot.
+5. Avoid touching Spot while its motors are powered on (e.g., the motors are not locked out). Only get close enough to touch the robot if you are paying careful attention and know that no movement commands will be issued to the robot. Be as certain as possible that the robot will not move (but always be aware that unexpected movements are possible - for example, for self-balancing).
+6. When trying something new (with the controller or via the API), inform all bystanders and maintain a 2 meter distance from the robot.
 
 ## After Use
 1. Put the Spot in its designated storage place (marked by **TBD**). It is best to walk the Spot to this place before powering it off.
