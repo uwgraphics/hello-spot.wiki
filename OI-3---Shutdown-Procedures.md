@@ -6,7 +6,7 @@
 ## OI 3.1 - Shutdown Instructions
 1. Walk Spot to charging, storage, or transport location.  Always walk Spot instead of carrying it whenever possible. 
 2. Place arm into the 'Stow' pose using the tablet controller.
-3. Using the controller, have Spot sit (or roll over for battery removal). Power off motors.
+3. Using the controller, have Spot sit (or roll over per [OI 4.2.2](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-422-rolling-using-robot-controller)). Power off motors.
 
 ![tablet_battery_info](https://github.com/uwgraphics/hello-spot/assets/124805046/1a61cba1-f342-419e-bf79-c4a47e8e8ecc)
 
