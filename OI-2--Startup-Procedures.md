@@ -45,4 +45,6 @@ Derived from Reference (a)
 
 2.   Swipe up from the lock screen and select the Spot app.
 
-3.   Proceed with robot startup.
+3.   If needed, go to the Notes app and copy/paste the username and password for the Spot.
+
+3.   Proceed with robot startup. 
