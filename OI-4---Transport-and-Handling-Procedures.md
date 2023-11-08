@@ -28,7 +28,7 @@ Developed from Reference (f)
 1. Ensure that adequate space is around the robot. The robot needs approximately 3 square feet to be manually rolled, and the operator must be able to step around the robot.
 
 2. If rolling robot onto its side:
-    1. Ensure the Velcro strap is in place on the Spot Arm.
+    1. Install the Velcro strap on the Spot Arm.
     2. Grab both handles on the opposite side of the robot from where you are standing.
     3. Position both feet against the robot's feet on the side you are standing on.
     4. Using your feet to brace the robot, lift the robot and roll it to 90 degrees. Allow the hip motors to move as needed.
@@ -44,7 +44,7 @@ Developed from Reference (f)
     ![image](https://github.com/uwgraphics/hello-spot/assets/124805046/7d00ec36-3aad-4982-81c9-cb53fe58ced3)
 
 3. If rolling Spot back onto its belly:
-    1. Ensure the Velcro strap is in place on the Spot Arm.
+    1. Install the Velcro strap on the Spot Arm.
     2. Grab both handles on the opposite side of the robot from where you are standing.
     3. Position both feet against the robot feet on the ground.
     4. Carefully lift the robot to 90 degrees, then pause. 
@@ -56,13 +56,14 @@ Developed from Reference (f)
     7. Lower the robot into the 'sit' position. 
     8. Grab the back legs by the handles, lift, and rotate hip joints inwards to bring the robot chassis into full contact with the ground.
     9. Grab the front legs by the handles, lift, and rotate hip joints inwards to bring the robot chassis into full contact with the ground.
-    10. Re-orient the arm as needed to ensure that it is in the 'stowed' position. 
+    10. Re-orient the arm as needed to ensure that it is in the 'stowed' position.
 
-4. Check over the robot to make sure all limbs are in a neutral state and not unduly stressed.
+4. Check over the robot to make sure all limbs are in a neutral state and not unduly stressed. Remove Velcro strap from arm and store.
 
 ### OI 4.2.2 Rolling using Robot Controller
 
 1. Ensure that the robot is fully powered on and active.
+2. If not already removed, REMOVE SPOT ARM VELCRO STRAP.
 2. Ensure that the robot has 2m of clear space around it - the robot may roll to either side.
     1. If rolling the robot onto its side, make sure the robot is in the 'sit' position.
     3. Open the battery menu on the tablet and select the 'Roll Over' button as shown in the image below.
