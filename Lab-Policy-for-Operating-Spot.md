@@ -36,6 +36,8 @@
 4. It is the operator's responsibility to warn bystanders, and keep them an appropriate distance from the robot.
 5. Avoid touching Spot while its motors are powered on (e.g., the motors are not locked out). Only get close enough to touch the robot if you are paying careful attention and know that no movement commands will be issued to the robot. Be as certain as possible that the robot will not move (but always be aware that unexpected movements are possible - for example, for self-balancing).
 6. When trying something new (with the controller or via the API), inform all bystanders and maintain a 2 meter distance from the robot.
+7. Follow the Boston Dynamics guidelines. For example, if something happens, have the robot "sit". Avoid the "emergency stop" which causes the robot to lose power and collapse, unless there is a really good reason to do so.
+8. If anything potentially anomalous or dangerous happens, have the robot sit. 
 
 ## After Use
 1. Put the Spot in its designated storage place (marked by **TBD**). It is best to walk the Spot to this place before powering it off.
