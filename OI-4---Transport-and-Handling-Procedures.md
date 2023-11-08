@@ -31,7 +31,7 @@ Developed from Reference (f)
     UNDER DEVELOPMENT
 ## OI 4.4 Unboxing Spot with Arm
 Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
-⚠ **CAUTION** ⚠ Be sure to not overextend Spot Arm joints when maneuvering robot. Refer to Spot Arm information in OI 7[ADD LINK].
+⚠ **CAUTION** ⚠ Be sure to not overextend Spot Arm joints when maneuvering robot.
 1. Open the case and remove the foam bridge across the center. If needed, remove the robot controller and accessories from their locations in the case. 
 2. Lift the arm so that it is fully extended as seen below. 
 
@@ -53,13 +53,16 @@ Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article
 Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
 ⚠ **CAUTION** ⚠ Be sure to rotate and orient the joints exactly as described, otherwise it may ultimately not sit properly in the box.
 1. Position the robot such that the front of the robot is oriented towards the right side of the case (as you are facing it with the top open).
-2. With two people, lifting per OI 4.1 [ADD LINK], lift the robot into the case.
+2. With two people, lifting per [OI 4.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-41-lifting-spot), lift the robot into the case. Be sure to avoid overextending leg joints-- refer to image at the end of this OI for proper leg positioning.
 3. Grab the last gripper joint and pull straight up so the arm is fully extended. 
+
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/76e397cf-374e-4f27-9ede-e649259c32f0)
+
 4. Rotate the base of the arm counter-clockwise 180 degrees.
 5. Twist the upper forearm 45 degrees clockwise while holding the gripper in place.  
 
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/78fd1ed8-314a-4b86-a9f9-549885a303c3)
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/7f703f54-b63f-4a3b-bd9b-2422d1671aff)
 
 6. Lower the arm onto the back of the robot, placing the foam bridge underneath the elbow. Spot should look like the image below:
 
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/984199fc-b38b-4b2b-9391-d87e848c8506)
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/2ac43361-dca6-477b-b2ed-1cef7b150e8e)
