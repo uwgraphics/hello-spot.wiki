@@ -17,12 +17,9 @@
 5. Roll the robot back over, preferably using the tablet controller per [OI 4.2.2](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-422-rolling-using-robot-controller). If needed, it is acceptable to roll the robot with Safe Rolling per [OI 4.2.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-421-safe-rolling).
 
 ### OI 5.1.2 - Removing Battery
-1. Ensure robot is sitting. 
+1. Ensure robot is sitting or on its side. 
 
-2. If rolling the robot with the tablet controller, prior to shutdown, roll the robot per [OI 4.2.2](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-422-rolling-using-robot-controller). 
-    1. Once the robot is on its side, proceed through the rest of the shutdown steps.
-    2. Once robot is fully powered down, proceed with battery removal.
-3. If rolling the robot with safe rolling, post-shutdown, roll per [OI 4.2.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-421-safe-rolling).
+3. If rolling the robot to its side with safe rolling, post-shutdown, roll per [OI 4.2.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-421-safe-rolling).
 
 4. Unlatch the battery handle and pull the battery out of the robot.
 
