@@ -17,33 +17,37 @@ Developed from Reference (f)
 4. Carefully place the robot down on the new surface and release handles. Ensure that no leg joints are improperly positioned 
 
 ## OI 4.2 - Rolling Spot
-Developed from Reference (f) and Reference (c)
 
 ⚠ **CAUTION** ⚠ Robot cannot fully roll over if Spot Arm is installed. Rolling the robot with the Spot Arm will leave the robot on its side, not its back. Maintain caution when working with a partially rolled robot.
 
 ### OI 4.2.1 Safe Rolling
+
 ### OI 4.2.2 Rolling using Robot Controller
+
 ## OI 4.3 Transporting Spot
 ### OI 4.3.1 Transporting Spot Within the Computer Sciences Building
+    UNDER DEVELOPMENT
 ### OI 4.3.2 Transporting Spot Over Longer Distances
+    UNDER DEVELOPMENT
 ## OI 4.4 Unboxing Spot with Arm
 Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
 ⚠ **CAUTION** ⚠ Be sure to not overextend Spot Arm joints when maneuvering robot. Refer to Spot Arm information in OI 7[ADD LINK].
 1. Open the case and remove the foam bridge across the center. If needed, remove the robot controller and accessories from their locations in the case. 
 2. Lift the arm so that it is fully extended as seen below. 
 
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/e112f7c6-979d-441f-be4d-92830e5b916e)
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/5f669395-fbf7-427c-8218-2600827f35e7)
+
 
 3. Twist the upper forearm 45 degrees counterclockwise while holding the gripper in place (i.e. the gripper should not rotate).
 
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/bcc4555e-d959-4517-82a3-89b3c10ed81b)
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/a16b67e5-8057-43b4-ab65-bd4fcff28e8b)
 
 4. Rotate the base of the arm clockwise 180 degrees. Arm should now be facing towards the front of Spot.
 5. Lower the arm into the stowed position as shown below. 
 
-![image](https://github.com/uwgraphics/hello-spot/assets/124805046/ec014138-3f59-422b-9bf0-afdd6befd0dd)
+![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/ebf67e10-47e7-45a8-bee7-b723b6ba2a6e)
 
-6. With two people, lift Spot out of the case using the handles at both ends of the robot per OI 4.1[ADD LINK]. 
+6. With two people, lift Spot out of the case using the handles at both ends of the robot per [OI 4.1](https://github.com/uwgraphics/hello-spot/wiki/OI-4---Transport-and-Handling-Procedures#oi-41-lifting-spot). 
 
 ## OI 4.5 Boxing Spot with Arm
 Refer to [Spot Arm Boxing/Unboxing](https://support.bostondynamics.com/s/article/Spot-Arm-boxing-unboxing) for more details.
