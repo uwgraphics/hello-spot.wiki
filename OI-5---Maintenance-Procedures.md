@@ -1,6 +1,5 @@
 # OI 5 - Maintenance Procedures
 ## OI 5.1 - Installing and Removing Battery
-Derived from Reference (b)
 
 ### OI 5.1.1 - Installing Battery
 1. Ensure robot is powered off, sitting, and safe. 
