@@ -31,3 +31,4 @@ Resources for the Spot Arm
 [Spot Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
 
 [Spot Arm – Detailed Operation](https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts)
+[Spot Fiducials](https://support.bostondynamics.com/s/article/About-Fiducials)
