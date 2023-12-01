@@ -30,7 +30,7 @@ Derived from Reference (a)
     3. Select the Spot from the list of available WiFi networks. 
     4. Enter the user name and password:
        1. Username: admin
-       2. Password: bn537eyexetcd
+       2. Password: bn537eyxetcd
     5. Select "Power On" on the controller.
 3. Enable motor power by pressing the motor lockout button on the rear of the robot, disabling the motor lockout. Ensure any bystanders are clear of the robot and operators are attentive. Spot could now move unexpectedly and is considered an active robot.
 4. Once the motor lockout button is flashing red, turn motor power on using the tablet.
