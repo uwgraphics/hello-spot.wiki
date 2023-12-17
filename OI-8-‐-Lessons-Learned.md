@@ -6,3 +6,5 @@
 3. Touching a point on the floor on the tablet WILL cause Spot to go to that location, even if arm is being operated. Spot must be SPECIFICALLY in the 'grab object' mode to allow auto-grab by selecting an object.
 
 4. Top-down is the preferred mode for grasping most objects. It will orient the 'palm' of the gripper down and grab the object from two sides.
+
+5. DANGER! When commanding a robot movement via the API, a movement command will throw an exception unless a software E-Stop "endpoint" is running in a separate terminal (see BD Python API quickstart guide). HOWEVER, if the tablet is logged into the robot and no "STOP" button shows, the robot still thinks there is an "E-STOP Endpoint" and will execute the movement without the user having a STOP button available to them. Be careful! Always have a software E-Stop or tablet "STOP" button available before executing a movement command.
