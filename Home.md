@@ -9,7 +9,7 @@ We take safety seriously in the lab. As an Authorized Operator, you will be resp
 Becoming an Authorized Operator involves 3 steps:
 1. Learn how to operate spot safely and effectively in general. You will need to read excerpts from the "Spot Instructions for Use" which details important safety considerations and operational instructions.
 2. Learn how to operate the Spot in our campus spaces, you will need to read the Lab Policy for Operating Spot.
-3. Once you are an Authorized Operator you must add your name to the list of Authorized Operators before operating spot.
+3. Talk to the PI who will confirm that you have done 1 and 2 and will "sign off" that you are an Authorized Operator. Once you are an Authorized Operator you must add your name to the list of Authorized Operators before operating spot.
 
 To become an Authorized Operator, follow the steps in the Wiki on: (1) [Authorized Operator Training page](https://github.com/uwgraphics/hello-spot/wiki/Spot-Authorized-Operator-Training), and (2) [Lab Policy for Operating Spot](https://github.com/uwgraphics/hello-spot/wiki/Lab-Policy-for-Operating-Spot)
 
