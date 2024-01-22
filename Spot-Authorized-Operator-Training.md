@@ -15,6 +15,8 @@ It is important to be familiar with as much of the operating procedures as possi
 
 ## SAFETY - Boston Dynamics Spot Information and Web Articles
 
+The main document is the Boston Dynamics [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf). It's 92 pages, and doesn't cover the arm. Not everything is important, but it is worth looking through everything to get a sense of what's there so that you can find it if you need it. 
+
 1. Key Terminology, Legend, and Schematic -- Section 1.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 2. Spot Safety Instructions
  - PART 1: [Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
@@ -37,7 +39,6 @@ It is important to be familiar with as much of the operating procedures as possi
 12. Recovering from a Fall -- section 5.10 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 13. Recommended safety practices during Spot operation -- Section 5.12 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 
-
 ## OPERATION
 1. [Spot Controller](https://support.bostondynamics.com/s/article/Spot-controller)
 2. [Spot Startup and Shutdown Procedures](https://support.bostondynamics.com/s/article/Startup-Procedure)
@@ -57,8 +58,18 @@ OPTIONAL OPERATION READINGS:
 5. [Getting Started With Autowalk](https://support.bostondynamics.com/s/article/Getting-Started-with-Autowalk)
 
 
-*** THIS CONCLUDES THE SAFETY AND OPERATION INFORMATION YOU NEED TO LEARN ***
-*** PLEASE REFER TO LAB POLICY FOR OPERATING SPOT ***
+## Some Key Points
+
+1. Understand the safety issues with the robot so you can keep bystanders safe. Once you understand the robot, it is mainly common sense. No one should be close to the robot unless they are paying attention (since it can move suddenly), and they should be aware of the pinch points. 
+2. Understand the issues around battery maintenance. The paragraph "Always remove the battery when Spot is not in use unless Spot is connected to shore power or sitting on a powered Spot Dock. Batteries left in Spot while not in use will continue to discharge, even when Spot is powered off. Batteries left in an unpowered Spot for more than 24 hours may be damaged beyond repair." is repeated over and over.
+3. Understand the startup and shutdown procedures - including how to put the Spot into the case with the arm. 
+4. Understand the different ways to stop the robot. You will need to do the right thing at the right time.
+5. You should understand how to tele-operate the robot with the controller, even if you are just programming it.
+
+## Other things to look at.
+
+Lab Policies
+
 
 
 # Familiarization:
