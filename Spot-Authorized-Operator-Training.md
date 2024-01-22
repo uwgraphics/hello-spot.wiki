@@ -2,10 +2,19 @@
 
 The Spot and Spot Arm are delivered with detailed and comprehensive Manuals that provide all the information pertaining to the safe and effective operation of Spot and Spot Arm. As such, to Become an Authorized Operator, you will need to learn information from those two sources. The essential parts of the safety and operation information detailed in the manuals "Spot Instructions for Use" and "Spot Arm Information for Use" are linked to below. Additionally, to become an Authorized Operator, you will need to learn the rules regarding the operation of OUR Spot specifically in OUR campus spaces/offices -- that information can be found in Lab Policy for Operating Spot.
 
-INTRODUCTION TO SPOT
+There are several things you must know:
+
+1. How to operate the spot safely (minimizing the risks to people around)
+2. How to keep the spot in good working condition (mainly the battery)
+3. The lab policies in place to help us ensure #1 and #2
+
+It is important to be familiar with as much of the operating procedures as possible before using the robot. You don't want to be searching for instructions every time something goes wrong.
+
+## INTRODUCTION TO SPOT - Boston Dynamics Overview
 1. High level overview of Spot. This is only general information, and is an introduction to the topics you will learn more about below. [About the Spot Robot](https://support.bostondynamics.com/s/article/About-the-Spot-robot)
 
-SAFETY
+## SAFETY - Boston Dynamics Spot Information and Web Articles
+
 1. Key Terminology, Legend, and Schematic -- Section 1.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 2. Spot Safety Instructions
  - PART 1: [Spot Intro Safety and Handling](https://support.bostondynamics.com/s/article/Safely-Handling-Spot)
@@ -29,7 +38,7 @@ SAFETY
 13. Recommended safety practices during Spot operation -- Section 5.12 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 
 
-OPERATION
+## OPERATION
 1. [Spot Controller](https://support.bostondynamics.com/s/article/Spot-controller)
 2. [Spot Startup and Shutdown Procedures](https://support.bostondynamics.com/s/article/Startup-Procedure)
 3. [Spot Operational Basics](https://support.bostondynamics.com/s/article/Spot-on)
