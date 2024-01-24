@@ -1,7 +1,5 @@
 # Required Learning Materials
 
-The Spot and Spot Arm are delivered with detailed and comprehensive Manuals that provide all the information pertaining to the safe and effective operation of Spot and Spot Arm. As such, to Become an Authorized Operator, you will need to learn information from those two sources. The essential parts of the safety and operation information detailed in the manuals "Spot Instructions for Use" and "Spot Arm Information for Use" are linked to below. Additionally, to become an Authorized Operator, you will need to learn the rules regarding the operation of OUR Spot specifically in OUR campus spaces/offices -- that information can be found in Lab Policy for Operating Spot.
-
 There are several things you must know:
 
 1. How to operate the spot safely (minimizing the risks to people around)
@@ -66,11 +64,6 @@ OPTIONAL OPERATION READINGS:
 4. Understand the different ways to stop the robot. You will need to do the right thing at the right time.
 5. You should understand how to tele-operate the robot with the controller, even if you are just programming it.
 
-## Other things to look at.
-
-Lab Policies
-
-
 
 # Familiarization:
 Review the following links from Boston Dynamics:
@@ -112,17 +105,3 @@ Review the following lab-specific procedures:
 [Spot Battery and Charging](https://youtu.be/zWtQEAg4O58?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
 [Spot Operational Safety](https://youtu.be/hAJpHUf6xOE?list=PLwQV1NIf0wR4iNNIwifK79TQDlLzwdzdB)
 Safety decisions are based on the judgement of the operator. All authorized operators are expected to understand the risks and limitations of the Spot platform and operate the robot accordingly. -->
-
-# Assessment
-Schedule a time with an authorized operator to demonstrate operation of the robot. 
-Test-out should consist of the following, without authorized operator assistance but with access to all Boston Dynamics and wiki resources:
-1. Start up the robot.
-2. Move the robot body in the 'stand' mode.
-3. Walk, using multiple gaits and heights, around the lab space. 
-4. Manipulate the arm with the robot body stationary. Arm must use all six axes available to it.
-5. Grab an object off the floor, starting from approximately 10 feet away. 
-6. Rotate through all robot cameras and position robot such that operator is in each camera's field of view.
-7. Use at least one of the autonomous operation methods (autonomous grab, door opening, or travel to selected point)
-8. (OPTIONAL) Bring the robot up and down a set of stairs.
-
-This test-out should take at least half an hour to allow for adequate familiarization with the robot.
