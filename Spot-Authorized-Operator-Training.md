@@ -38,6 +38,7 @@ The main document is the Boston Dynamics [Spot Information and Use](https://d3cj
 13. Recommended safety practices during Spot operation -- Section 5.12 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 
 ## OPERATION
+REQUIRED READINGS:
 1. [Spot Controller](https://support.bostondynamics.com/s/article/Spot-controller)
 2. [Spot Startup and Shutdown Procedures](https://support.bostondynamics.com/s/article/Startup-Procedure)
 3. [Spot Operational Basics](https://support.bostondynamics.com/s/article/Spot-on)
@@ -48,7 +49,7 @@ The main document is the Boston Dynamics [Spot Information and Use](https://d3cj
 8. [Basic Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-quick-start)
 9. Read the section in the Wiki on "Lessons Learned" to give you a head start on tacit knowledge acquired by lab members.
 
-OPTIONAL OPERATION READINGS:
+OPTIONAL READINGS:
 1. [Detailed Arm Operation](https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts)
 2. If you will be attaching payloads or accessories to Spot, you MUST read Section 4.2 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 3. [Preventative Maintenance For Spot](https://support.bostondynamics.com/s/article/Preventative-maintenance-for-Spot)
