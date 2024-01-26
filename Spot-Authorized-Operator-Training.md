@@ -13,7 +13,7 @@ It is important to be familiar with as much of the operating procedures as possi
 
 ## SAFETY - Boston Dynamics Spot Information and Web Articles
 
-The main document is the Boston Dynamics [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf). It's 92 pages, and doesn't cover the arm. Not everything is important, but it is worth looking through everything to get a sense of what's there so that you can find it if you need it. 
+The main document is the Boston Dynamics [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf). It's 92 pages, and doesn't cover the arm. Not everything is important, but it is worth looking through everything to get a sense of what's there so that you can find it if you need it. The REQUIRED readings are the following:
 
 1. Key Terminology, Legend, and Schematic -- Section 1.3 of [Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
 2. Spot Safety Instructions
