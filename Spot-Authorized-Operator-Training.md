@@ -79,14 +79,6 @@ Review the following links from Boston Dynamics:
 
 
 
-
-
-Suggested, but not explicitly required:
-
-[Spot Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/Spot+IFU+v2.0.pdf)
-
-[Spot Arm Information and Use](https://d3cjkvgbik1jtv.cloudfront.net/Spot+IFU/spot_arm_information_for_use_EN_v1.0.pdf)
-
 Review the following lab-specific procedures:
 
 [OI 2 - Startup Procedures](https://github.com/uwgraphics/hello-spot/wiki/OI-2---Startup-Procedures)
