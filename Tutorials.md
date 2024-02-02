@@ -12,7 +12,7 @@ Or view all the examples here: https://github.com/boston-dynamics/spot-sdk/tree/
 
 Finally, write your own code to accomplish the following:
 
-Goal 1: While the robot is sitting make the arm move sweep the floor around the robot. For this demo, sweeping is defined as the gripper moving in a U-shape around the front of the robot, and about 1-2 inches above the ground. The U-Shape can be composed of 3 straight paths like this: |_|
+Goal 1: While the robot is sitting make the arm move sweep the floor around the robot. For this demo, sweeping is defined as the gripper moving in a U-shape around the front of the robot, and about 1-2 inches above the ground. The U-Shape can be composed of 3 straight paths like this: |_|. To avoid collisions between the arm and the robot or ground while working on this code, it is HIGHLY suggested to first get the basic mechanics of moving the arm in a U-Shape while it is far from the robot and ground, and then, once the arm seems to move as you intend, have the arm perform the movement closer to the ground. 
 
 Goal 2: Make the robot stand up, move a little bit forward, sit down, do a sweep, stand up, move a little bit forward, do a sweep, and stand up.
 
