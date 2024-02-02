@@ -13,4 +13,4 @@
 
 7. When attaching a payload, update Spot's internal database of payloads which is accessible through Spot's website (navigate to the robot IP Address in your web browser).
 
-8. When spot is connected to Shore Power, placing a battery in the battery charger will cause Spot to NOT charge at all. That can lead to irreparable battery damage! Make sure to remove the battery in the charger once it is charged!
+8. When charging a battery in the charger, make sure to remove the battery once it is charged. When spot is connected to Shore Power, placing a battery in the battery charger will cause Spot to NOT charge at all (even once the battery is done charging). That can lead to irreparable damage to the battery in Spot! 
