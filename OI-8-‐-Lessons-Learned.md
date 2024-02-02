@@ -12,3 +12,5 @@
 6. When using the Python API, place the line `robot.authenticate(username=<USER>, password=<PASSWORD>)` before `bosdyn.client.util.authenticate(robot)` to avoid the terminal asking you for login credentials every time.
 
 7. When attaching a payload, update Spot's internal database of payloads which is accessible through Spot's website (navigate to the robot IP Address in your web browser).
+
+8. When spot is connected to Shore Power, placing a battery in the battery charger will cause Spot to NOT charge at all. That can lead to irreparable battery damage! Make sure to remove the battery in the charger once it is charged!
