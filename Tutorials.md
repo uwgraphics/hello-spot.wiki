@@ -10,3 +10,9 @@ Then, try out some of the provided examples. Pick 4-6 examples that sound intere
 Select from the Examples under different categories here: https://dev.bostondynamics.com/python/examples/readme
 Or view all the examples here: https://github.com/boston-dynamics/spot-sdk/tree/master/python/examples
 
+Finally, write your own code to accomplish the following:
+
+Goal 1: While the robot is sitting make the arm move sweep the floor around the robot. For this demo, sweeping is defined as the gripper moving in a U-shape around the front of the robot, and about 1-2 inches above the ground. The U-Shape can be composed of 3 straight paths like this: |_|
+
+Goal 2: Make the robot stand up, move a little bit forward, sit down, do a sweep, stand up, move a little bit forward, do a sweep, and stand up.
+
