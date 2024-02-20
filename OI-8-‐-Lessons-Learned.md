@@ -7,7 +7,7 @@
 
 4. Top-down is the preferred mode for grasping most objects. It will orient the 'palm' of the gripper down and grab the object from two sides.
 
-5. DANGER! When commanding a robot movement via the API, a movement command will throw an exception unless a software E-Stop "endpoint" is running in a separate terminal (see BD Python API quickstart guide). HOWEVER, if the tablet is logged into the robot and no "STOP" button shows, the robot still thinks there is an "E-STOP Endpoint" and will execute the movement without the user having a STOP button available to them. Be careful! Always have a software E-Stop or tablet "STOP" button available before executing a movement command.
+5. DANGER! When commanding a robot movement via the API, typically a movement command will throw an exception unless a software E-Stop "endpoint" is running in a separate terminal (see BD Python API quickstart guide). HOWEVER, if the tablet is logged into the robot and no "STOP" button shows, the robot still thinks there is an "E-STOP Endpoint" and will execute the API movement without the user having a STOP button available to them. As such, it's best to NOT use/log-in on the tablet when commanding the robot via the API, or intentionally rely on the tablet to be the E-Stop.
 
 6. When using the Python API, place the line `robot.authenticate(username=<USER>, password=<PASSWORD>)` before `bosdyn.client.util.authenticate(robot)` to avoid the terminal asking you for login credentials every time.
 
