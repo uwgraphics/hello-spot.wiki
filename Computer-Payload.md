@@ -46,13 +46,14 @@ To connect RPi or Jetson to GXP:
 * Test connection by pinging robot: ping 192.168.50.3
 * If failed, restart of RPi/Jetson might be required for changes to take effect
 
+# Power 
 ## Raspberry Pi 4 Power Requirements:
 Check the specs and update this documentation, but I think the Pi runs off of 5V⎓3A (15W) via USC-C or _____?
 
 Documentation for pi power requirements
 https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc 
 
-## Power
+## Power Provided by Spot's GXP
 Spot GXP Module Power Output:
 https://support.bostondynamics.com/s/article/Spot-General-Expansion-Payload-GXP
 
