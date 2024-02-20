@@ -1,4 +1,4 @@
-# Getting Started with the Spot Tablet Interface
+# Getting Started with the Spot
 
 This Wiki covers how to get started operating the Spot with the wireless tablet interface, and how to become an authorized user to be allowed to do so on your own. This wiki will direct you to official Spot documentation, which applies to any Spot robot, and to policies which are specific to operating our Spot in the lab. You are expected to be familiar with both before operating the Spot.
 
