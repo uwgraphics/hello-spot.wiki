@@ -1,0 +1,72 @@
+# Raspberry Pi 4
+We’re currently using the RPi4 (AKA "raspi 4") as the on-board computer. We tried to use the Nvidia Jetson Nano computer, but it did not work due to lack of support for the latest Jetpack OS, which is required for Spot’s ROS 2 package. However, we’re no longer trying to use Spot’s ROS 2 package. The raspi is running Ubuntu 22.04
+
+Note that we're using the term "Computer Payload" while avoiding the term "on-board computer" to avoid confusion with the internal computer of Spot.
+
+The benefit of programming Spot via the Computer Payload is that you can SSH into it while keeping your own computer connected to the internet. This convenience is made possible by the Computer Payload having been configured to connect to both Spot (specifically, the Spot's GXP), and the campus WiFi. Details about SSH and network configuration can be found below.
+
+# SSH, Remote Development, and Remote Desktop
+
+## SSH
+The IP address of the RPi may change at any moment, but generally keeping it turned ON maintains the same IP address: 
+
+`ssh pi@10.140.248.183`
+Ask lab mates for password.
+
+## Remote Development on Raspberry Pi
+For development purposes, you can use VS Code on your local machine to develop directly on the RPi via a network tunnel connection. Instructions on how to connect your VS Code environment to the RPi can be found [here](https://code.visualstudio.com/docs/remote/tunnels) 
+
+## Remote Desktop
+The RPi can theoretically be accessed with a remote desktop client, but instructions are still TBD.
+
+
+
+
+# Network
+The RPi or Jetson Nano computer can be connected to both WiFi for internet access (using a Wifi dongle), and the Spot simultaneously. The connection to Spot can be done either via the RJ45 port of the spot’s body or to the RJ45 port of the GXP, however each connection requires different network configurations on the RPi/Jetson – see the config instructions below. Also, the Jetson’s performance configuration should be set to Max as that seems to offer a more stable network connection.
+
+## Network Configuration Instructions
+### Wired Connection to Spot’s Body
+To connect RPi or Jetson to Spot’s body:
+* Connect Ethernet cable to the spot’s body, not GXP.
+* From the Network Settings of RPi, select “Wired connection”
+* IPv4 Settings → Routes → Use this connection only for resources on its network 
+* IPv4 Settings → Method: Manual → Set Address=10.0.0.6 (or similar), Set Netmask=24 (or 255.255.255.0 which is the same, but in a different format). Leave gateway blank
+* For more info, see: [Spot Network Setup](https://support.bostondynamics.com/s/article/Spot-network-setup)
+* Test connection by pinging robot: ping 10.0.0.3
+* If failed, restart of RPi/Jetson might be required for changes to take effect
+
+### Wired Connection to GXP
+To connect RPi or Jetson to GXP:
+* Connect Ethernet cable to the GXP (black onboard module with RJ45 and HD15 ports)
+* From the Network Settings of RPi, select “Wired connection”
+* IPv4 Settings → Routes → Use this connection only for resources on its network 
+* IPv4 Settings → Method: Manual → Set Address=192.168.50.5 if GXP is attached to the front payload port. Or Set Address=192.168.50.6 if GXP is connected to the rear payload port, Set Netmask=24 (or 255.255.255.0 which is the same, but in a different format). Leave gateway blank (even though the GXP Payload Reference (below) says otherwise)
+* For more info, see Page 6 of [GXP Payload Reference](https://www.generationrobots.com/media/spot-boston-dynamics/spot-2.0-gxp-payload-reference-rc1.pdf)
+* Test connection by pinging robot: ping 192.168.50.3
+* If failed, restart of RPi/Jetson might be required for changes to take effect
+
+
+
+## Power
+Spot GXP Module Power Output:
+https://support.bostondynamics.com/s/article/Spot-General-Expansion-Payload-GXP
+
+There is an HD15 port (same shape as VGA) on the back of the GXP that can provide regulated power at 5V, 12V, and 24V, to power payloads we attach to Spot.
+
+Output Maximum: 
+5V⎓2A (10W)
+12V⎓12.5A or 24⎓6.25A, or some combination up to 150W shared between 12V and 24V
+
+### Current ideas to power the RPi:
+Convert from HD15 to a MicroUSB plug that will connect to a portable battery, which itself will be connected to the RPi.
+Parts:
+[db15 breakout board](https://www.amazon.com/Uxcell-a15011600ux0309-Terminal-Breakout-Connectors/dp/B016FBVIJY)
+[power step down usb A output](https://www.newegg.com/jacobsparts-usbmod-g-step-down-voltage-regulator/p/2B7-003A-00061?Item=9SIA20PJZ03875)
+
+
+## Raspberry Pi 4 Power Requirements:
+Check the specs and update this documentation, but I think the Pi runs off of 5V⎓3A (15W) via USC-C or _____?
+
+Documentation for pi power requirements
+https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc 
