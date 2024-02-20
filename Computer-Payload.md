@@ -46,7 +46,11 @@ To connect RPi or Jetson to GXP:
 * Test connection by pinging robot: ping 192.168.50.3
 * If failed, restart of RPi/Jetson might be required for changes to take effect
 
+## Raspberry Pi 4 Power Requirements:
+Check the specs and update this documentation, but I think the Pi runs off of 5V⎓3A (15W) via USC-C or _____?
 
+Documentation for pi power requirements
+https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc 
 
 ## Power
 Spot GXP Module Power Output:
@@ -65,8 +69,4 @@ Parts:
 [power step down usb A output](https://www.newegg.com/jacobsparts-usbmod-g-step-down-voltage-regulator/p/2B7-003A-00061?Item=9SIA20PJZ03875)
 
 
-## Raspberry Pi 4 Power Requirements:
-Check the specs and update this documentation, but I think the Pi runs off of 5V⎓3A (15W) via USC-C or _____?
 
-Documentation for pi power requirements
-https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc 
