@@ -3,7 +3,7 @@ We’re currently using the RPi4 (AKA "raspi 4") as the on-board computer. We tr
 
 Note that we're using the term "Computer Payload" while avoiding the term "on-board computer" to avoid confusion with the internal computer of Spot.
 
-The benefit of programming Spot via the Computer Payload is that you can SSH into it while keeping your own computer connected to the internet. This convenience is made possible by the Computer Payload having been configured to connect to both Spot (specifically, the Spot's GXP), and the campus WiFi. Details about SSH and network configuration can be found below.
+The benefit of programming Spot via the Computer Payload is that you can SSH into it while keeping your own computer connected to the internet. This convenience is made possible by the Computer Payload having been configured to connect to both Spot (specifically, the Spot's GXP), and the campus WiFi. Details about SSH and network configuration can be found below. Additionally, programming Spot from the Computer Payload is beneficial because it's wired to the spot, which ensures a reliable connection (versus WiFi), and potentially offers lower latency when it comes to high bandwidth data or synchronized timestamps.
 
 # SSH, Remote Development, and Remote Desktop
 
