@@ -44,7 +44,7 @@
 ## After Use
 1. Put the Spot in its designated storage place (marked by **TBD**). It is best to walk the Spot to this place before powering it off.
 2. After powering off and putting away the robot, log the end time of your usage in the paper usage log.
-3. **Batteries must be removed OR robot should be connected to shore power at the end of a session.** If you will be around while it charges, charge the battery to full before putting it away. Do not leave the battery charging overnight. If you leave the battery uncharged (because you are leaving), coordinate to get it charged.
+3. **Battery must be removed from robot OR robot should be connected to shore power at the end of a session.** If a battery is left in the robot, even if it's OFF, without connecting to shore power it will drain completely and become damaged. If you will be around while it charges, charge the battery to full before putting it away. Do not leave the battery charging overnight. If you leave the battery uncharged (because you are leaving), coordinate to get it charged. 
 4. Plug in the controller to the USB-C cable next to the paper usage log. The controller can stay plugged in when not in use.
 5. Do not place the Spot in its storage box unless you intend to transport it (or know that the next user needs it in the box).
 6. Be present when charging the battery. If you know the battery is uncharged and you are around the lab when no one is using it, charge it.  (charging the battery should be done only by authorized users).
