@@ -29,7 +29,7 @@
 7. To lift the robot, two people are required. Rolling the robot can be done by a single (careful) person.
 8. Before powering on the robot, tell all bystanders not to touch the robot while it is powered on, and to maintain a 2 meter distance when possible. Inform all bystanders that the Spot is not a human-safe robot, and point out pinch points (arm and legs).
 9. If you intend to power up the robot while it is lying on its side (to install the battery) you should leave enough space around the robot for it to "self-right".
-10. While it is permissible for an authorized user to use the robot in the lab buy themselves, it is advisable to have another person around (in case the robot needs to be moved when powered off). If you are alone in the lab, have someone you can call if you need help.
+10. While it is permissible for an authorized user to use the robot in the lab by themselves, it is advisable to have another person around (in case the robot needs to be moved when powered off). If you are alone in the lab, have someone you can call if you need help.
 
 ## During Use
 1. At least one authorized user must be present. (this bears repeating)
