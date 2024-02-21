@@ -17,6 +17,7 @@
 3. The Boston Dynamics procedures and safety instructions should be followed (authorized users will be familiar with them). Lab policies extend these. 
 4. Authorized users are expected to stay current with the Slack channel and Wiki updates.  
 5. The Spot may only be touched in the presence of an authorized operator, even if it is powered off. The controller (and robot) should only be powered when an authorized operator is present.
+6. When taking Spot out of the lab, be prepared to respectfully and thoughtfully answer questions from the general public about the robot. That includes knowing basic things about the robot (weight, battery, AI safe-ness (ability to take over the world -- this question does come up occasionally)). And knowing how different people in the Lab are using the robot so that you can explain its purpose and future vision. Additionally, be prepared to operate Spot in a manner that makes the general public feel safe around the robot, while reminding people to stay 2 meters away.
 
 ## Preparing for Use
 1. Before powering on the robot, log your usage in the paper usage log.
