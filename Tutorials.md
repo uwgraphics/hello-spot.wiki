@@ -44,6 +44,10 @@ Goal 2: Make the robot stand up, move a little bit forward, sit down, do a sweep
 <sub> * https://support.bostondynamics.com/s/article/Robot-specifications </sub>
 <sub> * https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts </sub>
 
+##  Fun Facts
+* The Arm can avoid colliding with itself, the robot's body, and any properly configured payloads attached to the body! 
+* Spot's Depth cameras are custom Intel Realsense sensors!
 
+<sub> Sources: **Autonomous Spot: Long-Range Autonomous Exploration of Extreme Environments with Legged Locomotion** </sub>
 
 
