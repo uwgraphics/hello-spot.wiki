@@ -22,3 +22,28 @@ Goal 1: While the robot is sitting make the arm move sweep the floor around the 
 
 Goal 2: Make the robot stand up, move a little bit forward, sit down, do a sweep, stand up, move a little bit forward, do a sweep, and stand up.
 
+
+# Spot Fun Facts & Specs
+| Spec  | Value |
+| ------------- | ------------- |
+| Weight w/Battery+Arm    | 89.7 lbs  |
+| Weight w/ Battery       | 72.1 lbs  |
+| Battery Weight          | 11.5 lbs  |
+| Arm Weight              | 17.6 lbs  |
+| Max Speed               | 1.6 m/s (5.25 ft/s)  |
+| Weather Protection      | IP54 |
+| Slopes                  | +/- 30 degrees |
+| Typical Runtime         | 90 Minutes |
+| Name                    | TBD |
+| Number of Depth Sensors | 5 (2 front, 2 sides, and back)|
+| Depth Sensor Range      | 2 m / 6.5 ft |
+| Lift capacity at 0.5 m extension | 11 lbs |
+| Drag capacity (on carpet)| 55 lbs |
+
+<sub>Sources </sub>  
+<sub> * https://support.bostondynamics.com/s/article/Robot-specifications </sub>
+<sub> * https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts </sub>
+
+
+
+
