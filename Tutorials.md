@@ -28,8 +28,6 @@ Goal 2: Make the robot stand up, move a little bit forward, sit down, do a sweep
 | ------------- | ------------- |
 | Weight w/Battery+Arm    | 89.7 lbs  |
 | Weight w/ Battery       | 72.1 lbs  |
-| Battery Weight          | 11.5 lbs  |
-| Arm Weight              | 17.6 lbs  |
 | Max Speed               | 1.6 m/s (5.25 ft/s)  |
 | Weather Protection      | IP54 |
 | Slopes                  | +/- 30 degrees |
