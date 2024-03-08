@@ -5,7 +5,7 @@ Note that we're using the term "Computer Payload" while avoiding the term "on-bo
 
 The benefit of programming Spot via the Computer Payload is that you can SSH into it while keeping your own computer connected to the internet. This convenience is made possible by the Computer Payload having been configured to connect to both Spot (specifically, the Spot's GXP), and the campus WiFi. Details about SSH and network configuration can be found below. Additionally, programming Spot from the Computer Payload is beneficial because it's wired to the spot, which ensures a reliable connection (versus WiFi), and potentially offers lower latency when it comes to high bandwidth data or synchronized timestamps.
 
-# SSH, Remote Development, and Remote Desktop
+# SSH, Development, and Remote Desktop
 
 ## SSH
 The IP address of the RPi may change at any moment, but generally keeping it turned ON maintains the same IP address: 
@@ -13,7 +13,12 @@ The IP address of the RPi may change at any moment, but generally keeping it tur
 `ssh pi@10.140.248.183`
 Ask lab mates for password.
 
-## Remote Development on Raspberry Pi
+## Development on Raspberry Pi
+### Safety Configurations
+To ensure good security practices, do not upload code to Github that includes the robot's password. Instead, have your code read an environment variable that contains the password string -- see [here](https://stackoverflow.com/questions/4906977/how-can-i-access-environment-variables-in-python) for python instructions. The RPi4 has the spot's password set in the env variable: BOSDYN_CLIENT_PASSWORD
+This env var is set through `~/.bashrc` . See [here](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables) for more details
+
+### Remote Development
 For development purposes, you can use VS Code on your local machine to develop directly on the RPi via a network tunnel connection. Instructions on how to connect your VS Code environment to the RPi can be found [here](https://code.visualstudio.com/docs/remote/tunnels) 
 
 ## Remote Desktop
