@@ -5,6 +5,12 @@ Note that we're using the term "Computer Payload" while avoiding the term "on-bo
 
 The benefit of programming Spot via the Computer Payload is that you can SSH into it while keeping your own computer connected to the internet. This convenience is made possible by the Computer Payload having been configured to connect to both Spot (specifically, the Spot's GXP), and the campus WiFi. Details about SSH and network configuration can be found below. Additionally, programming Spot from the Computer Payload is beneficial because it's wired to the spot, which ensures a reliable connection (versus WiFi), and potentially offers lower latency when it comes to high bandwidth data or synchronized timestamps.
 
+# Storage
+Since the RPi's storage is limited by the SD card size, we've added a USB Drive to serve as additional storage space.
+To easily access the USB Drive, create symbolic links ("symlinks") in the home directory. For example, `~/Data/` is a symlink to the USB Drive's `Data` directory. Of course, feel free to use other workflows if preferred. 
+
+The symlink for Data was created using: `ln -s /media/pi/Samsung\ USB/Data ~/Data`
+
 # SSH, Development, and Remote Desktop
 
 ## SSH
