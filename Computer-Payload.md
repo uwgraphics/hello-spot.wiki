@@ -9,7 +9,7 @@ The benefit of programming Spot via the Computer Payload is that you can SSH int
 Since the RPi's storage is limited by the SD card size, we've added a USB Drive to serve as additional storage space.
 To easily access the USB Drive, create symbolic links ("symlinks") in the home directory. For example, `~/Data/` is a symlink to the USB Drive's `Data` directory. Of course, feel free to use other workflows if preferred. 
 
-The symlink for Data was created using: `ln -s /media/pi/Samsung\ USB/Data ~/Data`
+The symlink for Data was created using: `ln -s /media/pi/SamsungUSB/Data/ ~/Data`
 
 # SSH, Development, and Remote Desktop
 
