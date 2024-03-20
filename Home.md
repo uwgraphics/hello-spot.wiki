@@ -37,7 +37,7 @@ Becoming an Authorized Operator involves 4 steps:
 * The Arm can avoid colliding with itself, the robot's body, and any properly configured payloads attached to the body! 
 * Spot's Depth cameras are custom Intel Realsense sensors!
 
-<sub> Sources: **Autonomous Spot: Long-Range Autonomous Exploration of Extreme Environments with Legged Locomotion** </sub>
+<sub> Sources: "**Autonomous Spot: Long-Range Autonomous Exploration of Extreme Environments with Legged Locomotion**" </sub>
 
 
 
