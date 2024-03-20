@@ -11,6 +11,8 @@ To easily access the USB Drive, create symbolic links ("symlinks") in the home d
 
 The symlink for Data was created using: `ln -s /media/pi/SamsungUSB/Data/ ~/Data`
 
+If you have a Mac and want to remotely access the data on the raspi, see the "Remote Storage" below.
+
 # SSH, Development, and Remote Desktop
 
 ## SSH
@@ -26,6 +28,18 @@ This env var is set through `~/.bashrc` . See [here](https://askubuntu.com/quest
 
 ### Remote Development
 For development purposes, you can use VS Code on your local machine to develop directly on the RPi via a network tunnel connection. Instructions on how to connect your VS Code environment to the RPi can be found [here](https://code.visualstudio.com/docs/remote/tunnels) 
+
+## Remote Storage
+These instructions are for MacOS, but there should be alternatives for other OS's as well. To download the files on the raspi to your own Mac computer, you can use the plain old `scp` as follows: `scp pi@<ip_address>:<path_to_file> <local_destination>`
+However, a more user-friendly method of accessing files on pi remotely is to connect Finder (on Mac) to the raspi directly. See [here](https://gallaugher.com/makersnack-set-up-your-raspberry-pi-so-that-you-can-use-it-with-the-mac-finders-file-system/) for instructions. These instructions work for accessing the raspi's filesystem, but to access the USB Drive connected to the raspi, you might need to edit the mentioned `afp.conf` file to be:
+```
+[pi_USBDrive]
+path = /media/pi/SamsungUSB
+valid users = pi
+```
+Note: pi_USBDrive is just a name. It can be anything.
+
+Note: when connecting to the afp server through Finder, make sure the username is `pi`.
 
 ## Remote Desktop
 The RPi can theoretically be accessed with a remote desktop client, but instructions are still TBD.
