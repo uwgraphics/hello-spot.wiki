@@ -14,7 +14,7 @@ Becoming an Authorized Operator involves 4 steps:
 
 
 
-# Spot Fun Facts & Specs
+# Spot Specs & Fun Facts
 | Spec  | Value |
 | ------------- | ------------- |
 | Weight w/Battery+Arm    | 89.7 lbs  |
