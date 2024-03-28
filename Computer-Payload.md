@@ -20,7 +20,7 @@ If you have a Mac and want to remotely access the data on the raspi, see the "Re
 ## SSH
 The IP address of the RPi may change at any moment, but generally keeping it turned ON maintains the same IP address: 
 
-`ssh pi@10.140.248.183`
+`ssh pi@<IP_ADDRESS>`
 Ask lab mates for password.
 
 ## Development on Raspberry Pi
