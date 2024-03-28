@@ -11,7 +11,7 @@ To easily access the USB Drive, create symbolic links ("symlinks") in the home d
 
 The symlink for Data was created using: `ln -s /media/pi/SamsungUSB/Data/ ~/Data`
 
-Now, because accessing the USB Drive requires that it be 'mounted', there's a script in `/etc/fstab` to mount it during startup. Before the script was added, the USB Drive would only be mounted if you logged into the raspi in-person, but not if you only SSHed to it. With the script, the drive is mounted during startup which means that when you SSH to it, the USB Drive is already mounted and accessible. The added script is: `UUID=64A5-F009 /media/pi/SamsungUSB auto rw,user,nosuid,nodev,nofail,umask=1000 0 0`. This is supposed to also enable read/write access the drive, but that didn't work so `chmod` command was also used to enable read/write access on the USB Drive.
+Now, because accessing the USB Drive requires that it be 'mounted', there's a script in `/etc/fstab` to mount it during startup. The added script is: `UUID=64A5-F009 /media/pi/SamsungUSB auto rw,user,nosuid,nodev,nofail,umask=1000 0 0`. Before the script was added, the USB Drive would only be mounted if you logged into the raspi in-person, but not if you only SSHed to it. With the script, the drive is mounted during startup which means that when you SSH to it, the USB Drive is already mounted and accessible. The script was supposed to also enable read/write access the drive, but that didn't work so `chmod` command was also used to enable read/write access on the USB Drive.
 
 If you have a Mac and want to remotely access the data on the raspi, see the "Remote Storage" below.
 
