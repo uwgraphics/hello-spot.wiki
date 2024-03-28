@@ -26,7 +26,9 @@ Ask lab mates for password.
 ## Development on Raspberry Pi
 ### Safety Configurations
 To ensure good security practices, do not upload code to Github that includes the robot's password. Instead, have your code read an environment variable that contains the password string -- see [here](https://stackoverflow.com/questions/4906977/how-can-i-access-environment-variables-in-python) for python instructions. The RPi4 has the spot's password set in the env variable: BOSDYN_CLIENT_PASSWORD
-This env var is set through `~/.bashrc` . See [here](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables) for more details
+This env var can be set through `~/.bashrc` (which has already been done on the RPi4). See [here](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables) for more details
+
+When using the Spot's Python API, you can use the above instructions with the following code to authenticate the robot automatically: `robot.authenticate(username=<USER>, password=<PASSWORD>)` then `bosdyn.client.util.authenticate(robot)`. This avoids the terminal asking you for login credentials every time.
 
 ### Remote Development
 For development purposes, you can use VS Code on your local machine to develop directly on the RPi via a network tunnel connection. Instructions on how to connect your VS Code environment to the RPi can be found [here](https://code.visualstudio.com/docs/remote/tunnels) 
