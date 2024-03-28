@@ -52,7 +52,7 @@ The RPi can theoretically be accessed with a remote desktop client, but instruct
 
 
 # Network
-The RPi or Jetson Nano computer can be connected to both WiFi for internet access (using a Wifi dongle), and the Spot simultaneously. The connection to Spot can be done either via the RJ45 port of the spot’s body or to the RJ45 port of the GXP, however each connection requires different network configurations on the RPi/Jetson – see the config instructions below. Also, the Jetson’s performance configuration should be set to Max as that seems to offer a more stable network connection.
+The RPi or Jetson Nano computer can be connected to both WiFi for internet access, and the Spot simultaneously. The connection to Spot can be done either via the RJ45 port on the spot’s body or to the RJ45 port on the GXP, however each connection requires different network configurations on the RPi/Jetson – see the config instructions below. We're choosing to connect to the GXP because the RPi4 is a payload, and payloads are meant to be connected to the GXP. If using the Jetson Nano, the Jetson’s performance configuration should be set to Max as that seems to offer a more stable network connection.
 
 ## Network Configuration Instructions
 ### Wired Connection to Spot’s Body
