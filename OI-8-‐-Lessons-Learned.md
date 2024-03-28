@@ -11,6 +11,6 @@
 
 6. When accessing robot through Python API, instead of having to type in the robot password every time, you can automatically authenticate the robot in your code. See the Computer Payload wiki page for instructions 
 
-7. When attaching a payload, update Spot's internal database of payloads which is accessible through Spot's website (navigate to the robot IP Address in your web browser).
+7. When attaching a payload to Spot, update Spot's internal database of payloads to let it know about the new objects on its back (for collision avoidance and to help it account for its new center of gravity). The payload settings page is accessible through Spot's website (navigate to the robot IP Address in your web browser).
 
 8. When charging a battery in the charger, make sure to remove the battery once it is charged. When spot is connected to Shore Power, placing a battery in the battery charger will cause Spot to NOT charge at all (even once the battery is done charging). That can lead to irreparable damage to the battery in Spot! 
