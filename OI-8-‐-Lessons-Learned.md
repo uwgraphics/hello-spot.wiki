@@ -14,3 +14,5 @@
 7. When attaching a payload to Spot, update Spot's internal database of payloads to let it know about the new objects on its back (for collision avoidance and to help it account for its new center of gravity). The payload settings page is accessible through Spot's website (navigate to the robot IP Address in your web browser).
 
 8. When charging a battery in the charger, make sure to remove the battery once it is charged. When spot is connected to Shore Power, placing a battery in the battery charger will cause Spot to NOT charge at all (even once the battery is done charging). That can lead to irreparable damage to the battery in Spot! 
+
+9. When requesting images from Spot, note that the image's acquisition time is in the Spot's Clock. At of time of writing, Spot's clock is roughly 4 minutes in the future. As such, you'll need to convert the acquisition time to the computer payload's time using the clock difference provided by Spot's [Time Sync](https://dev.bostondynamics.com/python/examples/time_sync/readme) functionality
