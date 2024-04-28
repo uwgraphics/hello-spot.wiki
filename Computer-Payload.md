@@ -76,6 +76,21 @@ To connect RPi or Jetson to GXP:
 * If failed, restart of RPi/Jetson might be required for changes to take effect
 
 # Power 
+## Wiring Safety
+
+**WARNING Please make sure the wires used have an appropriate guage size (smaller guage number == bigger diameter) appropriate DC current (AMPS) and DC voltage rating. When in doubt, oversize wire as bigger diamater -> higher current limit WARNING** 
+
+#### wire color code
+
+RED = DEAD (if you touch) = 5, 12, or 24v <br>
+BLACK = GROUND
+
+Power = voltage * current.
+
+Make sure to double-check the maximum gauge the breakout board can support (i think max around 16-18 gauge. double check that plz). If gauge too large (number too small), it won't fit in the breakout board
+
+**WARNING Plz always double check the wiring with a multimeter and work with the robot turned off and battery unplugged. Remove device from GXP and spot before modifying the wiring. Anything more than .009 amps will send you straight to Jesus as your muscles can't let go (according to [OSHA](https://www.osha.gov/sites/default/files/2019-04/Basic_Electricity_Materials.pdf)). The spot outputs 2A - 12.5A WARNING**
+
 ## Raspberry Pi 4 Power Requirements:
 Check the specs and update this documentation, but I think the Pi runs off of 5V⎓3A (15W) via USC-C or _____?
 
@@ -84,19 +99,42 @@ https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc
 
 ## Power Provided by Spot's GXP
 Spot GXP Module Power Output:
-https://support.bostondynamics.com/s/article/Spot-General-Expansion-Payload-GXP
+https://support.bostondynamics.com/s/article/Spot-General-Expansion-Payload-GXP 
+contains pinout for the HD15 port
 
-There is an HD15 port (same shape as VGA) on the back of the GXP that can provide regulated power at 5V, 12V, and 24V, to power payloads we attach to Spot.
+There is an HD15 port (same shape as VGA) on the back of the GXP that can provide regulated power at 5V, 12V, and 24V, to power payloads we attach to Spot. The power is regulated at the voltage level. That means it will stay at that voltage level regardless of the power draw. (until you exceed the power rating). Because the voltage is locked, the current varies to the power requirement of the connected device. 
+
+To access the power, an HD15 port breakout board is required. Check documentation for the pinout.
+
 
 Output Maximum: 
 5V⎓2A (10W)
 12V⎓12.5A or 24⎓6.25A, or some combination up to 150W shared between 12V and 24V
 
-### Current ideas to power the RPi:
+### Current ideas to power the RPi (or any USB power device):
+
+To connect USB devices, use a DC buck converter to USB rated for 12v - 24v input that steps down to 5v output. If the buck converter supports quick charge, that's fine. 5v from GXP will not work because its power output is capped at 10 watts, but many devices need 15 watts.  
+
 Convert from HD15 to a MicroUSB plug that will connect to a portable battery, which itself will be connected to the RPi.
 Parts:
 [db15 breakout board](https://www.amazon.com/Uxcell-a15011600ux0309-Terminal-Breakout-Connectors/dp/B016FBVIJY)
-[power step down usb A output](https://www.newegg.com/jacobsparts-usbmod-g-step-down-voltage-regulator/p/2B7-003A-00061?Item=9SIA20PJZ03875)
+[power step down usb A output](https://www.amazon.com/Converter-DROK-Charging-Regulator-Transformer/dp/B087RHWTJW)
+
+### how to attach barrel plug to spot
+Find a barrel plug ur willing to sacrifice. Look at the OEM barrel plug that comes with device to determine polarity. 
+
+Barrel connectors don't have a defined polarity. Instead, what you'll have is the polarity set by the device that you want to use, if the device is using DC in the first place. Near the receptacle for the barrel connector you might see a sign with something like this:
+
+<img src="https://github.com/uwgraphics/hello-spot/assets/111018578/db22c95e-f27f-40d2-92db-79ced3cd08d1" width=50% height=50%>
+
+Take note of the signs marked on your device where the + and - symbols are drawn.
+
+On the example above, the + sign is connected to outer shell in this example, meaning that the outside of the connector is positive and the - sign is connected to the black dot in the middle, meaning that the inside connection is negative.
+
+If the symbols are the other way round, the opposite is true. If the line touching the tip in the centre has a + (plus) symbol, this means the tip is positive, and the outer shell is negative.
+
+In any case, you need to research this for your particular device. There is no general rule. [source](https://electronics.stackexchange.com/questions/167204/which-end-of-a-barrel-connector-is-positive) 
 
 
+Use a multimeter on your sacrifical barrel plug to determine which wire corresponds to outer shell and which wire corriesopnds to inner connection. **Double and Triple check the polarity of OEM and sacrifical barrel plug or meet God.** 
 
