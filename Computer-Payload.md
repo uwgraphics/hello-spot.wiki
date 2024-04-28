@@ -121,7 +121,7 @@ Due to available solutions on the market, we went with the convenient route of b
 
 To connect USB devices, use a DC buck converter to USB rated for 12v - 24v input that steps down to 5v output. If the buck converter supports quick charge, that's fine. You will need to solder ground and hot wire to the device for a secure and safe connection. 
 
-Additionally, we want to use the battery to keep the pi going while the robot is off due to various reasons. Thus we connected a portal battery bank to the pi. This bank is being constantly charged by the robot itself. 
+Additionally, we want to use the battery to keep the pi going while the robot is off due to various reasons. Thus we connected a portal battery bank to the pi. This bank is being constantly charged by the robot itself through a USB cable from the buck converter. 
 
 The battery specs are ___. The Anker battery we are using tends to reboot when we change from charging to uncharging and vice versa. 
 
