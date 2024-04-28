@@ -78,12 +78,12 @@ To connect RPi or Jetson to GXP:
 # Power 
 ## Wiring Safety
 
-**WARNING Please make sure the wires used have an appropriate guage size (smaller guage number == bigger diameter) appropriate DC current (AMPS) and DC voltage rating. When in doubt, oversize wire as bigger diamater -> higher current limit WARNING** 
+**WARNING Please make sure the wires used have an appropriate guage size (smaller guage number == bigger diameter) appropriate DC current (AMPS) and DC voltage rating. When in doubt, oversize wire as bigger diameter -> higher current limit WARNING** 
 
 #### wire color code
 
-RED = DEAD (if you touch) = 5, 12, or 24v <br>
-BLACK = GROUND
+RED = DEAD (if you touch) = Live wire = Hot wire = 5, 12, or 24v <br>
+BLACK = GROUND = 0v
 
 Power = voltage * current.
 
@@ -92,7 +92,7 @@ Make sure to double-check the maximum gauge the breakout board can support (i th
 **WARNING Plz always double check the wiring with a multimeter and work with the robot turned off and battery unplugged. Remove device from GXP and spot before modifying the wiring. Anything more than .009 amps will send you straight to Jesus as your muscles can't let go (according to [OSHA](https://www.osha.gov/sites/default/files/2019-04/Basic_Electricity_Materials.pdf)). The spot outputs 2A - 12.5A WARNING**
 
 ## Raspberry Pi 4 Power Requirements:
-Check the specs and update this documentation, but I think the Pi runs off of 5V⎓3A (15W) via USC-C or _____?
+The Pi runs off of 5V⎓3A (15W) via USC-C or direct 15v and wires.
 
 Documentation for pi power requirements
 https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/raspberry-pi/power-supplies.adoc 
@@ -104,24 +104,42 @@ contains pinout for the HD15 port
 
 There is an HD15 port (same shape as VGA) on the back of the GXP that can provide regulated power at 5V, 12V, and 24V, to power payloads we attach to Spot. The power is regulated at the voltage level. That means it will stay at that voltage level regardless of the power draw. (until you exceed the power rating). Because the voltage is locked, the current varies to the power requirement of the connected device. 
 
-To access the power, an HD15 port breakout board is required. Check documentation for the pinout.
+However, how do we plug in the wires into the GXP port and have the wires stay there? Furthermore, a bunch of wires loosely attached to the port looks bad and is a hazard. To access the power, a male HD15 port breakout board is required. Check documentation for the pinout. The benefit of these boards is that they provide clean and securing wiring to the GXP's HD15 port. The breakout board is convenient because it is labeled with port numbers and adding or removing wires only requires a screwdriver (no soldering).
 
 
 Output Maximum: 
 5V⎓2A (10W)
 12V⎓12.5A or 24⎓6.25A, or some combination up to 150W shared between 12V and 24V
 
-### Current ideas to power the RPi (or any USB power device):
+### Current configuration to power the RPi (or any USB power device):
 
-To connect USB devices, use a DC buck converter to USB rated for 12v - 24v input that steps down to 5v output. If the buck converter supports quick charge, that's fine. 5v from GXP will not work because its power output is capped at 10 watts, but many devices need 15 watts.  
+We must somehow use the spot GXP to power USB devices. There are two initial problems to solve. These devices usually require 5 volts 3 amps for 15 watts. However, the GXP's 5-volt output only supports 10 watts, thus leaving devices underpowered. The rationale is to use a buck converter to step down the voltage of the GXP's 12v or 24v output.
 
-Convert from HD15 to a MicroUSB plug that will connect to a portable battery, which itself will be connected to the RPi.
+Another issue is that you can't plug live and ground wires into a USB port due to obvious issues. Thus we must buy a device to convert bare wire power into USB power. 
+
+Due to available solutions on the market, we went with the convenient route of buying a buck converter that also outputs the power in a USB A format, (which may have USB handshaking capabilities which idk is required for 15 watts). Aka a two-in-one solution. It is trivial to buy either a cable or an adaptor to convert from USB A to USB C or other USB connection formats (micro, B, etc..)
+
+To connect USB devices, use a DC buck converter to USB rated for 12v - 24v input that steps down to 5v output. If the buck converter supports quick charge, that's fine. You will need to solder ground and hot wire to the device for a secure and safe connection. 
+
+Additionally, we want to use the battery to keep the pi going while the robot is off due to various reasons. Thus we connected a portal battery bank to the pi. This bank is being constantly charged by the robot itself. 
+
+The battery specs are ___. The Anker battery we are using tends to reboot when we change from charging to uncharging and vice versa. 
+
+TODO: add picture of wiring setup
+
 Parts:
 [db15 breakout board](https://www.amazon.com/Uxcell-a15011600ux0309-Terminal-Breakout-Connectors/dp/B016FBVIJY)
 [power step down usb A output](https://www.amazon.com/Converter-DROK-Charging-Regulator-Transformer/dp/B087RHWTJW)
 
 ### how to attach barrel plug to spot
-Find a barrel plug ur willing to sacrifice. Look at the OEM barrel plug that comes with device to determine polarity. 
+
+Some devices do not support USB power and require a barrel plug connection. For these devices, there are 2 possible routes to power these devices directly from GXP. 
+
+Find a barrel plug you are willing to sacrifice that has the right shape.
+
+Another option is [barrel plugs Amazon](https://www.amazon.com/43x2pcs-Connectors-Security-Lighting-MILAPEAK/dp/B072BXB2Y8) (don't be lazy and remember to double-check the wire gauge)
+
+To determine the wiring of the new barrel plug, you must look at the OEM barrel plug that comes with the device to determine polarity. 
 
 Barrel connectors don't have a defined polarity. Instead, what you'll have is the polarity set by the device that you want to use, if the device is using DC in the first place. Near the receptacle for the barrel connector you might see a sign with something like this:
 
@@ -129,12 +147,13 @@ Barrel connectors don't have a defined polarity. Instead, what you'll have is th
 
 Take note of the signs marked on your device where the + and - symbols are drawn.
 
-On the example above, the + sign is connected to outer shell in this example, meaning that the outside of the connector is positive and the - sign is connected to the black dot in the middle, meaning that the inside connection is negative.
+On the example above, the + sign is connected to the outer shell in this example, meaning that the outside of the connector is positive and the - sign is connected to the black dot in the middle, meaning that the inside connection is negative.
 
-If the symbols are the other way round, the opposite is true. If the line touching the tip in the centre has a + (plus) symbol, this means the tip is positive, and the outer shell is negative.
+If the symbols are the other way around, the opposite is true. If the line touching the tip in the center has a + (plus) symbol, this means the tip is positive, and the outer shell is negative.
 
 In any case, you need to research this for your particular device. There is no general rule. [source](https://electronics.stackexchange.com/questions/167204/which-end-of-a-barrel-connector-is-positive) 
 
 
-Use a multimeter on your sacrifical barrel plug to determine which wire corresponds to outer shell and which wire corriesopnds to inner connection. **Double and Triple check the polarity of OEM and sacrifical barrel plug or meet God.** 
+Use a multimeter on your sacrificial barrel plug to determine which wire corresponds to the outer shell and which wire corresponds to the inner connection. **Double and Triple check the polarity of OEM and sacrificial barrel plug or meet God.** 
 
+Once everything is considered, take the hot and ground wire and directly attach it to the GXP's breakout board. Take the barrel plug and attach to the device. 
