@@ -115,13 +115,11 @@ Output Maximum:
 
 To power the RPi and other USB devices from the GXP, there are two initial problems to solve. These devices usually require 5 volts 3 amps for 15 watts. However, the GXP's 5-volt output only supports 10 watts, thus leaving devices underpowered. The rationale is to use a buck converter to step down the voltage of the GXP's 12v or 24v output. Another issue is that you can't plug live and ground wires into a USB port due to obvious issues. Thus we must buy a device to convert bare wire power into USB power. 
 
-Due to available solutions on the market, we went with the convenient route of buying a buck converter that also outputs the power in a USB A format, (which may have USB handshaking capabilities which idk is required for 15 watts). Aka a two-in-one solution. It is trivial to buy either a cable or an adaptor to convert from USB A to USB C or other USB connection formats (micro, B, etc..)
+Due to available solutions on the market, we went with the convenient route of buying a buck converter that also outputs the power in a USB A format, (which may have USB handshaking capabilities which idk is required for 15 watts). Aka a two-in-one solution. It is trivial to buy either a cable or an adaptor to convert from USB A to USB C or other USB connection formats (micro, B, etc..) To connect USB devices, use a DC buck converter to USB rated for 12v - 24v input that steps down to 5v output. If the buck converter supports quick charge, that's fine. You will need to solder ground and hot wire to the device for a secure and safe connection. 
 
-To connect USB devices, use a DC buck converter to USB rated for 12v - 24v input that steps down to 5v output. If the buck converter supports quick charge, that's fine. You will need to solder ground and hot wire to the device for a secure and safe connection. 
+Additionally, we sometimes want to keep the RPi running while the robot is off, so we added an on-board external battery. This bank can be constantly charged by the robot itself through a USB cable from the buck converter. However, The Anker battery we are using tends to reboot when we change from charging to uncharging and vice versa, so if the RPi is connected, it loses power temporarily and reboots.
 
-Additionally, we want to use the battery to keep the pi going while the robot is off due to various reasons. Thus we connected a portal battery bank to the pi. This bank is being constantly charged by the robot itself through a USB cable from the buck converter. 
-
-The battery specs are ___. The Anker battery we are using tends to reboot when we change from charging to uncharging and vice versa. 
+The battery specs are ___.  
 
 TODO: add picture of wiring setup
 
@@ -129,29 +127,17 @@ Parts:
 [db15 breakout board](https://www.amazon.com/Uxcell-a15011600ux0309-Terminal-Breakout-Connectors/dp/B016FBVIJY)
 [power step down usb A output](https://www.amazon.com/Converter-DROK-Charging-Regulator-Transformer/dp/B087RHWTJW)
 
-### how to attach barrel plug to spot
+### Converting from Spot's GXP to a Barrel Plug
 
-Some devices do not support USB power and require a barrel plug connection. For these devices, there are 2 possible routes to power these devices directly from GXP. 
+Some devices do not support USB power and require a barrel plug connection. For these devices, there are 2 possible routes to power these devices directly from GXP. Find a barrel plug you are willing to sacrifice that has the right shape. Another option is [barrel plugs Amazon](https://www.amazon.com/43x2pcs-Connectors-Security-Lighting-MILAPEAK/dp/B072BXB2Y8) (don't be lazy and remember to double-check the wire gauge)
 
-Find a barrel plug you are willing to sacrifice that has the right shape.
+To determine the wiring of the new barrel plug, you must look at the OEM barrel plug that comes with the device to determine polarity. Barrel connectors don't have a defined polarity. Instead, what you'll have is the polarity set by the device that you want to use, if the device is using DC in the first place. Near the receptacle for the barrel connector you might see a sign with something like this:
 
-Another option is [barrel plugs Amazon](https://www.amazon.com/43x2pcs-Connectors-Security-Lighting-MILAPEAK/dp/B072BXB2Y8) (don't be lazy and remember to double-check the wire gauge)
+<img src="https://github.com/uwgraphics/hello-spot/assets/111018578/db22c95e-f27f-40d2-92db-79ced3cd08d1" width=10% height=10%>
 
-To determine the wiring of the new barrel plug, you must look at the OEM barrel plug that comes with the device to determine polarity. 
-
-Barrel connectors don't have a defined polarity. Instead, what you'll have is the polarity set by the device that you want to use, if the device is using DC in the first place. Near the receptacle for the barrel connector you might see a sign with something like this:
-
-<img src="https://github.com/uwgraphics/hello-spot/assets/111018578/db22c95e-f27f-40d2-92db-79ced3cd08d1" width=50% height=50%>
-
-Take note of the signs marked on your device where the + and - symbols are drawn.
-
-On the example above, the + sign is connected to the outer shell in this example, meaning that the outside of the connector is positive and the - sign is connected to the black dot in the middle, meaning that the inside connection is negative.
-
-If the symbols are the other way around, the opposite is true. If the line touching the tip in the center has a + (plus) symbol, this means the tip is positive, and the outer shell is negative.
+Take note of the signs marked on your device where the + and - symbols are drawn.On the example above, the + sign is connected to the outer shell in this example, meaning that the outside of the connector is positive and the - sign is connected to the black dot in the middle, meaning that the inside connection is negative.If the symbols are the other way around, the opposite is true. If the line touching the tip in the center has a + (plus) symbol, this means the tip is positive, and the outer shell is negative.
 
 In any case, you need to research this for your particular device. There is no general rule. [source](https://electronics.stackexchange.com/questions/167204/which-end-of-a-barrel-connector-is-positive) 
 
 
-Use a multimeter on your sacrificial barrel plug to determine which wire corresponds to the outer shell and which wire corresponds to the inner connection. **Double and Triple check the polarity of OEM and sacrificial barrel plug or meet God.** 
-
-Once everything is considered, take the hot and ground wire and directly attach it to the GXP's breakout board. Take the barrel plug and attach to the device. 
+Use a multimeter on your sacrificial barrel plug to determine which wire corresponds to the outer shell and which wire corresponds to the inner connection. **Double and Triple check the polarity of OEM and sacrificial barrel plug or meet God.** Once everything is considered, take the hot and ground wire and directly attach it to the GXP's breakout board. Take the barrel plug and attach to the device. 
