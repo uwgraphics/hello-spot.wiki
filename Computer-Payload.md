@@ -113,9 +113,7 @@ Output Maximum:
 
 ### Current configuration to power the RPi (or any USB power device):
 
-We must somehow use the spot GXP to power USB devices. There are two initial problems to solve. These devices usually require 5 volts 3 amps for 15 watts. However, the GXP's 5-volt output only supports 10 watts, thus leaving devices underpowered. The rationale is to use a buck converter to step down the voltage of the GXP's 12v or 24v output.
-
-Another issue is that you can't plug live and ground wires into a USB port due to obvious issues. Thus we must buy a device to convert bare wire power into USB power. 
+To power the RPi and other USB devices from the GXP, there are two initial problems to solve. These devices usually require 5 volts 3 amps for 15 watts. However, the GXP's 5-volt output only supports 10 watts, thus leaving devices underpowered. The rationale is to use a buck converter to step down the voltage of the GXP's 12v or 24v output. Another issue is that you can't plug live and ground wires into a USB port due to obvious issues. Thus we must buy a device to convert bare wire power into USB power. 
 
 Due to available solutions on the market, we went with the convenient route of buying a buck converter that also outputs the power in a USB A format, (which may have USB handshaking capabilities which idk is required for 15 watts). Aka a two-in-one solution. It is trivial to buy either a cable or an adaptor to convert from USB A to USB C or other USB connection formats (micro, B, etc..)
 
