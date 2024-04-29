@@ -1,5 +1,5 @@
 # Raspberry Pi 4
-We’re currently using the RPi4 (AKA "raspi 4") as the on-board computer. We tried to use the Nvidia Jetson Nano computer, but it did not work due to lack of support for the latest Jetpack OS, which is required for Spot’s ROS 2 package. However, we’re no longer trying to use Spot’s ROS 2 package. The raspi is running Ubuntu 22.04
+We’re currently using the RPi4 (AKA "raspi 4") as the computer mounted on top of Spot. We tried to use the Nvidia Jetson Nano computer, but it did not work due to lack of support for the latest Jetpack OS, which is required for Spot’s ROS 2 package. However, we’re no longer trying to use Spot’s ROS 2 package. The raspi is running Ubuntu 22.04, and there are plans to switch to RPi 5 in 2024.
 
 Note that we're using the term "Computer Payload" while avoiding the term "on-board computer" to avoid confusion with the internal computer of Spot.
 
