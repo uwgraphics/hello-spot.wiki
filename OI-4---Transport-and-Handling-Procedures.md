@@ -1,37 +1,42 @@
 # OI 4 - Transport and Handling Procedures
+
 ## OI 4.1: Lifting Spot
+
 Developed from Reference (f)
 
 ⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
 
 ⚠ **CAUTION** ⚠ Spot's integrated handles are located near pinch points in the robot's hip joints. Proceed with caution when using handles to avoid injury.
 
-1. Robot can only be lifted if the robot is powered off or sitting with the motors locked out. As a reminder, the motor lockout button must be entirely OFF for the lockout to be engaged. If the motor lockout button is still red (flashing or solid), refer to [OI 2.2.3](https://github.com/uwgraphics/hello-spot/wiki/OI-2---Startup-Procedures#oi-22---robot-startup-instructions) to determine next steps. Typically, motors must be turned off by the tablet controller, then have the lockout engaged.
+1. Spot can only be lifted if it is powered off or sitting with its motors locked out. As a reminder, the motor lockout button must be entirely OFF for the lockout to be engaged. If the motor lockout button is still red (flashing or solid), press it again to turn off the motors.
 
-2. As a pair, reach down and grab the fabric handles at the robot's hips. Handles should be grabbed with a closed fist to avoid pinch points at hips.
+⚠ **CAUTION** ⚠ Pressing the motor lockout button while Spot is standing will make it immediately fall to the ground and possibly onto a foot if there is one under it.
+
+2. As a pair, reach down and grab the fabric handles at the robot's hips. Handles should be grabbed with a closed fist to avoid pinch points at its hips.
 
 3. As a pair, lift with knees and move Spot as needed. Be sure to communicate with lifting partner to avoid damage to robot. See below for an example of a good lift. 
       
 ![rtaImage](https://github.com/uwgraphics/hello-spot/assets/124805046/543f9705-450c-42a6-a04c-872a755951ba)
 
-4. Carefully place the robot down on the new surface and release handles. Ensure that no leg joints are improperly positioned 
+4. Carefully place the robot down on the new surface and release its handles. Then ensure that no leg joints are improperly positioned.
 
-## OI 4.2 - Rolling Spot
+## OI 4.2 - Rolling Over Spot
 
-⚠ **CAUTION** ⚠ Robot cannot fully roll over if Spot Arm is installed. Rolling the robot with the Spot Arm will leave the robot on its side, not its back. Maintain caution when working with a partially rolled robot.
+⚠ **CAUTION** ⚠ Robot cannot fully roll over if it has an arm installed. Rolling the robot with an arm installed will leave the robot on its side, not its back. Maintain caution when working with a partially rolled robot.
 
 ### OI 4.2.1 Safe Rolling
+
 ⚠ **CAUTION** ⚠ Ensure that only the fabric handles on the hips are used to rotate the robot. Rotating with any other point can cause hands to get caught in pinch points.
 
 ⚠ **CAUTION** ⚠ The Spot Arm prevents the robot from rolling all the way over. Only roll the robot until it is on its side and the arm is resting on the ground.
 
 1. Ensure that adequate space is around the robot. The robot needs approximately 3 square feet to be manually rolled, and the operator must be able to step around the robot.
 
-2. If rolling robot onto its side:
+2. If rolling Spot onto its side:
     1. Install the Velcro strap on the Spot Arm.
     2. Grab both handles on the opposite side of the robot from where you are standing.
     3. Position both feet against the robot's feet on the side you are standing on.
-    4. Using your feet to brace the robot, lift the robot and roll it to 90 degrees. Allow the hip motors to move as needed.
+    4. Using your feet to brace the robot, lift the robot and roll it 90 degrees. Allow the hip motors to move as needed.
 
     ⚠ **CAUTION** ⚠ At 90 degrees, the robot is somewhat unstable. Maintain caution of pinch points, fast rotation of the robot, and foot placement.
 

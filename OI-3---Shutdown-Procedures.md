@@ -1,6 +1,5 @@
 # OI 3 - Shutdown Procedure
 
-
 ⚠ **CAUTION** ⚠ Only lift Spot with two people. The combined robot-arm assembly weighs nearly 90 pounds and is not ergonomic.
 
 ## OI 3.1 - Shutdown Instructions
@@ -20,8 +19,9 @@
 9. Set up batteries so that they are fully charged for the next user.
 
 ## OI 3.2 - Tablet Controller Shutdown
+
 1. Lock the tablet with the button shown below
 
-![278834370-10c9ecd2-a3a1-4a64-ab9e-c956e73b75ca](https://github.com/uwgraphics/hello-spot/assets/124805046/d59c8011-3e0f-4cfa-98a7-2074968dcaeb)
+![Tablet Graphic](https://github.com/uwgraphics/hello-spot/assets/124805046/d59c8011-3e0f-4cfa-98a7-2074968dcaeb)
 
 2. Return the tablet to the desk and plug it in.
