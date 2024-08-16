@@ -28,20 +28,19 @@ Unfortunately, the SDK itself does not have a great deal of online method and ty
 A few additional examples of using the SDK to move Spot around can be found at https://github.com/uwgraphics/SpotSweepingDemosAlex24.
 
 # Spot Specs & Fun Facts
-| Spec                             | Value                         |
-| -------------------------------- | ----------------------------- |
-<!--| Nickname                         | Spot                 |-->
-| Weight w/Battery+Arm             | 89.7 lbs                      |
-| Weight w/ Battery                | 72.1 lbs                      |
-| Max Speed                        | 1.6 m/s (5.25 ft/s)           |
-| Weather Protection               | IP54                          |
-| Slopes                           | +/- 30 degrees                |
-| Typical Runtime                  | 90 Minutes                    |
-| Number of Depth Sensors          | 5 (2 front, 2 sides, and back)|
-| Depth Sensor Range               | 2 m / 6.5 ft                  |
-| Lift capacity at 0.5 m extension | 11 lbs                        |
-| Drag capacity (on carpet)        | 55 lbs                        |
-| Payload Limit                    | 14kg (30 Ibs)
+| Spec                             | Value                          |
+| -------------------------------- | ------------------------------ |
+| Weight w/Battery+Arm             | 89.7 lbs                       |
+| Weight w/ Battery                | 72.1 lbs                       |
+| Max Speed                        | 1.6 m/s (5.25 ft/s)            |
+| Weather Protection               | IP54                           |
+| Slopes                           | +/- 30 degrees                 |
+| Typical Runtime                  | 90 Minutes                     |
+| Number of Depth Sensors          | 5 (2 front, 2 sides, and back) |
+| Depth Sensor Range               | 2 m / 6.5 ft                   |
+| Lift capacity at 0.5 m extension | 11 lbs                         |
+| Drag capacity (on carpet)        | 55 lbs                         |
+| Payload Limit                    | 14kg (30 Ibs)                  |
 
 <sub>Sources </sub>  
 <sub> * [Base Spot Specification PDF](./Pdfs/spot_specifications.pdf) </sub>
