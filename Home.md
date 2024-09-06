@@ -42,15 +42,16 @@ A few additional examples of using the SDK to move Spot around can be found at h
 | Drag capacity (on carpet)        | 55 lbs                         |
 | Payload Limit                    | 14kg (30 Ibs)                  |
 
-<sub>Sources </sub>  
-<sub> * [Base Spot Specification PDF](./Pdfs/spot_specifications.pdf) </sub>
-<sub> * https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts </sub>
+### Sources
+* [Base Spot Specification PDF](./Pdfs/spot_specifications.pdf)
+* https://support.bostondynamics.com/s/article/Spot-Arm-specifications-and-concepts
 
 ##  Fun Facts
-* The Arm can avoid colliding with itself, the robot's body, and any properly configured payloads attached to the body! 
-* Spot's Depth cameras are custom Intel Realsense sensors!
+ * The Arm can avoid colliding with itself, the robot's body, and any properly configured payloads attached to the body! 
+ * Spot's Depth cameras are custom Intel Realsense sensors!
 
-<sub> Sources: "[**Autonomous Spot: Long-Range Autonomous Exploration of Extreme Environments with Legged Locomotion**](https://www.researchgate.net/publication/349350997_Autonomous_Spot_Long-Range_Autonomous_Exploration_of_Extreme_Environments_with_Legged_Locomotion)" </sub>
+### Sources:
+ - "[**Autonomous Spot: Long-Range Autonomous Exploration of Extreme Environments with Legged Locomotion**](https://www.researchgate.net/publication/349350997_Autonomous_Spot_Long-Range_Autonomous_Exploration_of_Extreme_Environments_with_Legged_Locomotion)"
 
 
 
